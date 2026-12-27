@@ -1,9 +1,9 @@
 """Only serve hand-reviewed, unchanged images from the original photo collection."""
+import json
+import re
 from hashlib import sha256
 from html import escape
-import json
 from pathlib import Path
-import re
 
 BOXES = {
     "people/jack-luo": [("Field", "Computer science"), ("Education", "history/georgia-tech-era"),

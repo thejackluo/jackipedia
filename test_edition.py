@@ -1,15 +1,15 @@
 """Build a clean public edition and verify the complete internal navigation graph."""
-from html.parser import HTMLParser
-import json
 import hashlib
+import json
 import os
-from pathlib import Path
 import re
 import shutil
 import subprocess
 import sys
 import tempfile
 import unittest
+from html.parser import HTMLParser
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 
@@ -74,7 +74,7 @@ class Edition(unittest.TestCase):
         self.out = self.base / "dist"
 
     def build(self):
-        return subprocess.run([sys.executable, "build.sh"], cwd=self.base, capture_output=True, text=True,
+        return subprocess.run([sys.executable, "build.sh"], cwd=self.base, check=False, capture_output=True, text=True,
                               env=dict(os.environ, JACKIPEDIA_OUT=str(self.out)))
 
     def test_graph_and_boundaries(self):
@@ -94,6 +94,10 @@ class Edition(unittest.TestCase):
         pages = {"/"+p.relative_to(self.out).as_posix(): Page(p) for p in self.out.rglob("*.html")}
         rendered = {src for page in pages.values() for src in page.images}
         self.assertEqual(rendered, set(self.pictures))
+        self.assertGreaterEqual(len(rendered), 13)
+        self.assertGreaterEqual(sum(len(page.images) for page in pages.values()), 17)
+        for route in ("index", "wiki/people/jack-luo", "wiki/writings/limbinal", "wiki/interests/wikimedia-commons"):
+            self.assertTrue(pages["/" + route + ".html"].images, route)
         output = {"/"+p.relative_to(self.out).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
                   for p in (self.out / "assets").rglob("*") if p.is_file()}
         self.assertEqual(output, self.pictures)
@@ -109,7 +113,7 @@ class Edition(unittest.TestCase):
                 target, anchor = href.split("#")
                 self.assertEqual(text.removesuffix(" From"), pages[target].points[anchor], href)
         index = json.loads((self.out / "search-index.json").read_text())
-        expected = set(re.findall(r"^- \[\[(.+?)\]\]", (self.base / "index.md").read_text(), re.M))
+        expected = set(re.findall(r"^- \[\[(.+?)\]\]", (self.base / "index.md").read_text(), re.MULTILINE))
         published = {"/wiki/" + key + ".html" for key in expected}
         self.assertEqual({row["url"] for row in index}, published)
         self.assertEqual(set(json.loads((self.out / "random-articles.js").read_text().split(" = ")[1].rstrip(";\n"))), published)

@@ -1,16 +1,16 @@
 """Editor-only recovery and work list. Never write these results to the site."""
 import argparse
 import json
-from pathlib import Path
 import re
 import subprocess
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 ORIGINAL = "fa98f84c43f6a3a3fbab5e928d409234453bb7da"
 
 
 def git(*args):
-    p = subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True)
+    p = subprocess.run(["git", *args], cwd=ROOT, check=False, capture_output=True, text=True)
     if p.returncode:
         raise SystemExit("Original revision unavailable. Use a full checkout with history.")
     return p.stdout
@@ -18,7 +18,7 @@ def git(*args):
 
 def inventory():
     all_pages = {p.relative_to(ROOT / "wiki").as_posix()[:-3] for p in (ROOT / "wiki").rglob("*.md")}
-    public = set(re.findall(r"^- \[\[([^\]]+)\]\]", (ROOT / "index.md").read_text(), re.M))
+    public = set(re.findall(r"^- \[\[([^\]]+)\]\]", (ROOT / "index.md").read_text(), re.MULTILINE))
     legacy = set((ROOT / "retired.txt").read_text().splitlines())
     parked = all_pages - public
     return all_pages, public, legacy, parked
@@ -26,9 +26,10 @@ def inventory():
 
 def audit():
     pages, public, legacy, parked = inventory()
-    paths = git("ls-tree", "-r", "--name-only", ORIGINAL, "--", "wiki", "assets").splitlines()
+    listing = git("ls-tree", "-rz", "--name-only", ORIGINAL, "--", "wiki", "assets")
+    paths = listing.rstrip("\0").split("\0")
     missing = [name for name in paths if not (ROOT / name).is_file() or (ROOT / name).is_symlink()]
-    changed = git("diff", "--no-renames", "--name-only", ORIGINAL, "--", "assets").splitlines()
+    changed = git("diff", "--no-renames", "--name-only", "-z", ORIGINAL, "--", "assets").split("\0")
     altered = sorted(set(changed).intersection(paths))
     old_pages = [name for name in paths if name.startswith("wiki/") and name.endswith(".md")]
     originals = {name: git("show", ORIGINAL + ":" + name) for name in old_pages}

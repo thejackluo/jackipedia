@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Compile only reviewed articles. Never walk the vault or change Git state."""
-from collections import defaultdict
-from illustrations import reviewed, sidebar, figure
-from html import escape
 import json
 import os
-from pathlib import Path
 import re
 import subprocess
+from collections import defaultdict
+from html import escape
+from pathlib import Path
+
+from illustrations import figure, reviewed, sidebar
 
 ROOT = Path(__file__).resolve().parent
 OUT = Path(os.environ.get("JACKIPEDIA_OUT", "/var/www/jackipedia")).resolve()
@@ -100,7 +101,7 @@ def load():
 
 def recent(key):
     r = subprocess.run(["git", "log", "-n", "10", "--format=%h %as", "--", "wiki/" + key + ".md"],
-                       text=True, cwd=ROOT, capture_output=True)
+                       text=True, cwd=ROOT, check=False, capture_output=True)
     return [s.split() for s in r.stdout.splitlines() if re.fullmatch(r"[0-9a-f]+ \d{4}-\d\d-\d\d", s)]
 
 
@@ -216,8 +217,8 @@ def main():
         if language_links:
             html = html.replace("</h1>", "</h1>" + " · ".join(language_links), 1)
         files[url(k)] = shell(title, html, nav, tabs)
-        search.append(dict(title=title, url=url(k), summary=sentences[0], body=" ".join(sentences),
-                           cat=k.split("/")[0], tags=", ".join(CATALOG[t] for t in ARTICLES[k][2])))
+        search.append({"title": title, "url": url(k), "summary": sentences[0], "body": " ".join(sentences),
+                           "cat": k.split("/")[0], "tags": ", ".join(CATALOG[t] for t in ARTICLES[k][2])})
     home = f"""<h1>Jackipedia</h1>
 <p class="lead">An encyclopedia of {link('people/jack-luo', 'Jack Luo’s')} software, writing and creative work. Explore {len(search)} articles or follow a sentence to the subject it describes.</p>
 <div class="front">
@@ -255,7 +256,7 @@ def main():
             raise ValueError("Unexpected legacy path")
         files.setdefault(url(old), '<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>Jackipedia</title><p>This entry is outside the current edition. <a href="/index.html">Browse Jackipedia</a></p>')
     for route, doc in files.items():
-        if re.search(r"\b(?:\d{1,3}\.){3}\d{1,3}\b|[\w.+-]+@[\w.-]+\.\w+|/raw/|notion\.so|\[\[", doc, re.I):
+        if re.search(r"\b(?:\d{1,3}\.){3}\d{1,3}\b|[\w.+-]+@[\w.-]+\.\w+|/raw/|notion\.so|\[\[", doc, re.IGNORECASE):
             raise ValueError("Publication check failed: " + route)
         if (OUT / route[1:]).resolve() != OUT / route[1:]:
             raise ValueError("Unexpected output symlink")
