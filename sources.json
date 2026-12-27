@@ -630,5 +630,41 @@
   "juno-dec": [
     "Jackipedia, Juno, December 2026 edition",
     "https://github.com/thejackluo/jackipedia/blob/7cb5d0373fd27d4c1085f6441423251b5538ff20/wiki/projects/juno.md"
+  ],
+  "photo-catalog": [
+    "Jack Luo, gallery titles, photographs and dates",
+    "https://github.com/thejackluo/jack/blob/51e0386bf2a7cb69fb223a315ada60039e0580d0/website/src/data/gallery.json"
+  ],
+  "photo-walk": [
+    "Jack Luo, Journey timeline and photo notes",
+    "https://github.com/thejackluo/jack/blob/51e0386bf2a7cb69fb223a315ada60039e0580d0/website/src/components/room/Timeline.astro"
+  ],
+  "personal-intro": [
+    "Jack Luo, About and selected work",
+    "https://github.com/thejackluo/jack/blob/51e0386bf2a7cb69fb223a315ada60039e0580d0/website/src/components/room/Home.astro"
+  ],
+  "call-first": [
+    "Hack Club, first recording linked by Jack Luo",
+    "https://youtu.be/aVvZniTjHtM"
+  ],
+  "call-second": [
+    "Hack Club, second recording linked by Jack Luo",
+    "https://youtu.be/x0ZoUqVQp7l"
+  ],
+  "coverage-ai": [
+    "Towards AI, coverage of the Hack Club student event",
+    "https://towardsai.com/p/news/elon-musk-on-hack-clubs-high-school-student-members"
+  ],
+  "lesson-offer": [
+    "Jack Luo, September 7, 2024, website Easter egg",
+    "https://github.com/thejackluo/jack/blob/51e0386bf2a7cb69fb223a315ada60039e0580d0/website/src/content/blogs/luo.md"
+  ],
+  "route-demo": [
+    "Jack Luo, T Run route studio and guided demonstration",
+    "https://github.com/thejackluo/jack/blob/51e0386bf2a7cb69fb223a315ada60039e0580d0/website/src/content/projects/t-run.md"
+  ],
+  "essay-record": [
+    "Jackipedia, The Biggest Unsolved Question, earlier edition",
+    null
   ]
 }

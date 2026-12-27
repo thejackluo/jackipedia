@@ -22,3 +22,6 @@ One way to read the game is as a model of unequal opportunity, since changing a 
 
 For the illustrated version of Vivarium, Luo points to a [[interests/city-skylines|photograph]] taken on the Queensboro Bridge in August 2025. [^journey] <!-- bridge -->
 The fences along the walkway form a corridor with Manhattan at the far end, a setting Luo imagined emptied of pedestrians. [^journey] <!-- frame -->
+
+The photograph is titled The Walkway to Manhattan. A lone figure in the distance gives the fenced path a human scale. [^photo-catalog] <!-- walker -->
+Luo’s description of the [[history/new-york-city|New York photograph]] asks the viewer to take the figure out. What remains is a narrow passage with a whole city at its end. [^photo-walk] <!-- remove -->

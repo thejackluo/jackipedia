@@ -120,6 +120,14 @@ class Edition(unittest.TestCase):
         expected = set(re.findall(r"^- \[\[(.+?)\]\]", (self.base / "index.md").read_text(), re.MULTILINE))
         published = {"/wiki/" + key + ".html" for key in expected}
         self.assertEqual({row["url"] for row in index}, published)
+        previews = json.loads((self.out / "previews.json").read_text())
+        self.assertEqual(set(previews), published)
+        for row in index:
+            preview = previews[row["url"]]
+            self.assertEqual(preview["title"], row["title"])
+            self.assertEqual(preview["summary"], row["summary"].removeprefix("> "))
+            if preview["image"]:
+                self.assertIn(preview["image"], pages[row["url"]].images)
         self.assertEqual(set(json.loads((self.out / "random-articles.js").read_text().split(" = ")[1].rstrip(";\n"))), published)
         for route in published:
             self.assertTrue(pages[route].bullets, route)

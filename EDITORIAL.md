@@ -65,3 +65,11 @@ Use a fresh directory for the release. The tests exercise every internal route, 
 Before deployment verify the host's checkout, storage and document root. The old build log includes a disk space error. Preserve any later server edits. Build in a fresh staging directory, verify it, and switch the document root as a unit through the hosting system. An in-place build cannot protect against unknown old files or assets. Confirm the live article count and test /wiki/concepts/agent-memory.html, a source jump, a translation, a retired route and the search index before recording deployment.
 
 For the next pass, record the date, revision, new evidence, unresolved conflicts, coverage, tests and host status. Priorities are original publications for archival references, additional safe articles from the older collection and versioned translations. Never infer a biographical detail from a fictional narrator.
+
+## 2026-12-27 | Article and reader follow-up
+
+After the restored edition, the guide pass updated five entries. The next pass revisited twelve others. The edition now has 132 English entries, 951 cited passages, 464 reverse links, 37 verbatim excerpts and 50 picture placements using 41 paths. The earlier review still describes its own release.
+
+The seven gallery additions are unchanged JPEGs from the author’s public portfolio at revision `51e0386bf2a7cb69fb223a315ada60039e0580d0` in thejackluo/jack. Each file maps from `website/public/gallery/bNN.jpg` to `assets/photos/gallery-bNN.jpg`. Use the gallery catalog for captions. The New York, Vivarium, recording, China and city photography pages share these images. Preserve the sources and distinguish the photograph from the scene it suggested.
+
+The link preview is optional. It reads previews.json, generated only from the published article catalog. It must never fetch Markdown, draft titles or unpublished pictures. Check pointer hover, keyboard focus, Escape, direct touch navigation and both themes. On the New York page open the bridge photograph and check the five-picture sequence, wraparound, caption changes, keyboard arrows and close. Test at phone and desktop sizes. Running the public build and six edition tests also checks that every preview matches a public article and each preview image belongs to that article.
