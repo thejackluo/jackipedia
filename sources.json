@@ -1,0 +1,230 @@
+{
+  "journey": [
+    "Jack Luo, Journey",
+    "https://jack-luo.com/journey/"
+  ],
+  "remember": [
+    "Jack Luo, Building AI Agents That Remember, Act, and Learn",
+    "https://thejackluo8.medium.com/building-ai-agents-that-remember-act-and-learn-e6832e3c7629"
+  ],
+  "memory": [
+    "Jack Luo, Hierarchical Memory and Adaptive State Management for an AI Agent",
+    "https://thejackluo8.medium.com/hierarchical-memory-and-adaptive-state-management-for-an-ai-agent-f99a50562837"
+  ],
+  "log": [
+    "Rolo, Why we built a public shipping log",
+    "https://rolo.agentschool.io/blog/why-we-built-the-ship-log"
+  ],
+  "business": [
+    "Agent School, workflow automation overview",
+    "https://www.agentschool.io/"
+  ],
+  "build": [
+    "Jackipedia, editorial conventions and build guide",
+    "https://github.com/thejackluo/jackipedia/blob/master/EDITORIAL.md"
+  ],
+  "oldcrm": [
+    "Jackipedia, AgentDex entry, April 2026 edition (archival description)",
+    null
+  ],
+  "rolo": [
+    "Jack Luo, Rolo project description",
+    "https://jack-luo.com/projects/rolo/"
+  ],
+  "arkos": [
+    "Jack Luo, ARKOS project description",
+    "https://jack-luo.com/projects/arkos/"
+  ],
+  "energy": [
+    "Jack Luo, Efficore project description",
+    "https://jack-luo.com/projects/efficore/"
+  ],
+  "asymmetry": [
+    "Jack Luo, Asymmetry project description",
+    "https://jack-luo.com/projects/asymmetry/"
+  ],
+  "vify": [
+    "Jack Luo, Vify.ai project description",
+    "https://jack-luo.com/projects/vify-ai/"
+  ],
+  "t-run": [
+    "Jack Luo, T Run project description",
+    "https://jack-luo.com/projects/t-run/"
+  ],
+  "jackputer": [
+    "Jack Luo, Jackputer project description",
+    "https://jack-luo.com/projects/jackputer/"
+  ],
+  "wiki": [
+    "Jack Luo, Jackipedia project description",
+    "https://jack-luo.com/projects/jackipedia/"
+  ],
+  "magk": [
+    "Jack Luo, MAGK Excel project description",
+    "https://github.com/thejackluo/jack/blob/0b9e85c7d62cf1951a2a10db4d0ac3a50c4712d1/website/src/content/projects/magk-excel.md"
+  ],
+  "school": [
+    "Jack Luo, Agent School project description",
+    "https://github.com/thejackluo/jack/blob/0b9e85c7d62cf1951a2a10db4d0ac3a50c4712d1/website/src/content/projects/agent-school.md"
+  ],
+  "weave": [
+    "Jack Luo, Weave project description",
+    "https://github.com/thejackluo/jack/blob/0b9e85c7d62cf1951a2a10db4d0ac3a50c4712d1/website/src/content/projects/weave.md"
+  ],
+  "calendai": [
+    "Jack Luo, Calend.ai project description",
+    "https://github.com/thejackluo/jack/blob/0b9e85c7d62cf1951a2a10db4d0ac3a50c4712d1/website/src/content/projects/calendai.md"
+  ],
+  "agents": [
+    "Jackipedia archive, Agents in the Long Game of AI (May 2026 revision)",
+    "https://github.com/thejackluo/jackipedia/blob/fa98f84c43f6a3a3fbab5e928d409234453bb7da/wiki/books/agents-in-the-long-game.md"
+  ],
+  "life": [
+    "Jackipedia archive, Life 3.0 (May 2026 revision)",
+    "https://github.com/thejackluo/jackipedia/blob/fa98f84c43f6a3a3fbab5e928d409234453bb7da/wiki/books/life-30.md"
+  ],
+  "nations": [
+    "Jackipedia archive, Why Nations Fail (May 2026 revision)",
+    "https://github.com/thejackluo/jackipedia/blob/fa98f84c43f6a3a3fbab5e928d409234453bb7da/wiki/books/why-nations-fail.md"
+  ],
+  "power": [
+    "Jackipedia archive, Power (May 2026 revision)",
+    "https://github.com/thejackluo/jackipedia/blob/fa98f84c43f6a3a3fbab5e928d409234453bb7da/wiki/books/power-why-some-people.md"
+  ],
+  "design": [
+    "Jackipedia archive, The Design of Everyday Things (May 2026 revision)",
+    "https://github.com/thejackluo/jackipedia/blob/fa98f84c43f6a3a3fbab5e928d409234453bb7da/wiki/books/design-of-everyday-things.md"
+  ],
+  "three": [
+    "Jackipedia archive, The Three-Body Problem (May 2026 revision)",
+    "https://github.com/thejackluo/jackipedia/blob/fa98f84c43f6a3a3fbab5e928d409234453bb7da/wiki/books/three-body-problem.md"
+  ],
+  "essential": [
+    "Jackipedia archive, Essentialism (May 2026 revision)",
+    "https://github.com/thejackluo/jackipedia/blob/fa98f84c43f6a3a3fbab5e928d409234453bb7da/wiki/books/essentialism.md"
+  ],
+  "courage": [
+    "Jackipedia archive, The Courage to Be Disliked (May 2026 revision)",
+    "https://github.com/thejackluo/jackipedia/blob/fa98f84c43f6a3a3fbab5e928d409234453bb7da/wiki/books/the-courage-to-be-disliked.md"
+  ],
+  "zero": [
+    "Jackipedia archive, Zero to One (May 2026 revision)",
+    "https://github.com/thejackluo/jackipedia/blob/fa98f84c43f6a3a3fbab5e928d409234453bb7da/wiki/books/zero-to-one.md"
+  ],
+  "whale": [
+    "Jackipedia archive, Billion Dollar Whale (May 2026 revision)",
+    "https://github.com/thejackluo/jackipedia/blob/fa98f84c43f6a3a3fbab5e928d409234453bb7da/wiki/books/billion-dollar-whale.md"
+  ],
+  "prince": [
+    "Jackipedia archive, Blue Prince (May 2026 revision)",
+    "https://github.com/thejackluo/jackipedia/blob/fa98f84c43f6a3a3fbab5e928d409234453bb7da/wiki/interests/blue-prince.md"
+  ],
+  "factorio": [
+    "Jackipedia archive, Factorio (May 2026 revision)",
+    "https://github.com/thejackluo/jackipedia/blob/fa98f84c43f6a3a3fbab5e928d409234453bb7da/wiki/interests/factorio.md"
+  ],
+  "steins": [
+    "Jackipedia archive, Steins;Gate (May 2026 revision)",
+    "https://github.com/thejackluo/jackipedia/blob/fa98f84c43f6a3a3fbab5e928d409234453bb7da/wiki/interests/steins-gate.md"
+  ],
+  "browser": [
+    "Jackipedia archive, Browser agents and reinforcement learning (May 2026 revision)",
+    "https://github.com/thejackluo/jackipedia/blob/fa98f84c43f6a3a3fbab5e928d409234453bb7da/wiki/writings/browser-agents-drl.md"
+  ],
+  "walk": [
+    "Jackipedia archive, The Walk in the Park reflection (May 2026 revision)",
+    "https://github.com/thejackluo/jackipedia/blob/fa98f84c43f6a3a3fbab5e928d409234453bb7da/wiki/philosophy/walk-in-the-park-framework.md"
+  ],
+  "shelf": [
+    "Jackipedia archive, Reading notes (May 2026 revision)",
+    "https://github.com/thejackluo/jackipedia/blob/fa98f84c43f6a3a3fbab5e928d409234453bb7da/wiki/books/index.md"
+  ],
+  "story": [
+    "Jackipedia archive, Vivarium (May 2026 revision)",
+    "https://github.com/thejackluo/jackipedia/blob/fa98f84c43f6a3a3fbab5e928d409234453bb7da/wiki/writings/vivarium.md"
+  ],
+  "letter": [
+    "Jackipedia archive, Dear Dear Jack (May 2026 revision)",
+    "https://github.com/thejackluo/jackipedia/blob/fa98f84c43f6a3a3fbab5e928d409234453bb7da/wiki/writings/dear-dear-jack.md"
+  ],
+  "trek": [
+    "Jackipedia archive, Philmont travel journal (May 2026 revision)",
+    "https://github.com/thejackluo/jackipedia/blob/fa98f84c43f6a3a3fbab5e928d409234453bb7da/wiki/writings/philmont-2019.md"
+  ],
+  "house": [
+    "Jackipedia archive, Q House (May 2026 revision)",
+    null
+  ],
+  "original-trek": [
+    "Jack Luo, Philmont travel journal on Medium",
+    "https://thejackluo8.medium.com/philmont-a-journey-of-hiking-through-mountains-2019-1165c9c1f1e8"
+  ],
+  "original-letter": [
+    "Jack Luo, Dear Dear Jack on Medium",
+    "https://thejackluo8.medium.com/dear-dear-jack-234ba8488407"
+  ],
+  "original-story": [
+    "Jack Luo, Vivarium on Medium",
+    "https://thejackluo8.medium.com/vivarium-dc7cd79dc328"
+  ],
+  "commons": [
+    "Wikimedia Commons, Tech Square Phase 3",
+    "https://commons.wikimedia.org/wiki/File:Tech_square_phase_3.jpg"
+  ],
+  "society": [
+    "Jackipedia archive, AI, Society and Human Evolution (May 2026 revision)",
+    "https://github.com/thejackluo/jackipedia/blob/fa98f84c43f6a3a3fbab5e928d409234453bb7da/wiki/writings/ai-society-human-evolution.md"
+  ],
+  "buildspace": [
+    "Jackipedia archive, Buildspace (May 2026 revision)",
+    "https://github.com/thejackluo/jackipedia/blob/fa98f84c43f6a3a3fbab5e928d409234453bb7da/wiki/concepts/buildspace.md"
+  ],
+  "question": [
+    "Jack Luo, The Biggest Unsolved Question on Medium",
+    "https://thejackluo8.medium.com/the-biggest-unsolved-question-c8ba54c80275"
+  ],
+  "keynote": [
+    "Jack Luo, NVIDIA at CES 2026 on Medium",
+    "https://thejackluo8.medium.com/ces-2026-nvidia-keynote-33960ee9fbef"
+  ],
+  "edits": [
+    "Jackipedia archive, Wikipedia contributions (May 2026 revision)",
+    null
+  ],
+  "commonslist": [
+    "Jackipedia archive, Wikimedia Commons photographs (May 2026 revision)",
+    null
+  ],
+  "show": [
+    "Jackipedia archive, CES registration and event account (May 2026 revision)",
+    null
+  ],
+  "anime": [
+    "Jackipedia archive, Anime and adaptation (May 2026 revision)",
+    null
+  ],
+  "blogs": [
+    "Jackipedia archive, MIT Admissions blogs (May 2026 revision)",
+    null
+  ],
+  "bostonessay": [
+    "Jackipedia archive, Boston and the Future (May 2026 revision)",
+    "https://github.com/thejackluo/jackipedia/blob/fa98f84c43f6a3a3fbab5e928d409234453bb7da/wiki/writings/boston-and-the-future.md"
+  ],
+  "ea": [
+    "Jackipedia archive, Effective altruism (May 2026 revision)",
+    "https://github.com/thejackluo/jackipedia/blob/fa98f84c43f6a3a3fbab5e928d409234453bb7da/wiki/philosophy/effective-altruism.md"
+  ],
+  "figma": [
+    "Jackipedia archive, Figma and interface design (May 2026 revision)",
+    "https://github.com/thejackluo/jackipedia/blob/fa98f84c43f6a3a3fbab5e928d409234453bb7da/wiki/concepts/figma.md"
+  ],
+  "linear": [
+    "Jackipedia archive, Linear and issue tracking (May 2026 revision)",
+    null
+  ],
+  "media": [
+    "Jackipedia archive, MIT Media Lab (May 2026 revision)",
+    "https://github.com/thejackluo/jackipedia/blob/fa98f84c43f6a3a3fbab5e928d409234453bb7da/wiki/concepts/mit-media-lab.md"
+  ]
+}
