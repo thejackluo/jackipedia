@@ -9,9 +9,9 @@ On Ben Horowitz’s The Hard Thing About Hard Things, Luo’s review turns from 
 
 > I can physically feel the tension that Ben Horowitz has felt when he is building a startup through this book. [^r1] <!-- voice -->
 
-His review of [[books/zero-to-one|Zero to One]] takes a different approach, asking which ideas he could apply to his own projects. [^r1] <!-- contrast -->
+In his review of [[books/zero-to-one|Zero to One]], Luo describes already using some of Peter Thiel’s ideas in his own work on startups. [^r1] <!-- contrast -->
 
-The test for Dale Carnegie’s advice was how much of it Luo could recall and use years after closing the book. [^r1] <!-- carnegie-intro -->
+Luo judged Dale Carnegie’s How to Win Friends and Influence People by how useful its advice remained several years later. [^r1] <!-- carnegie-intro -->
 
 > A foundational piece of work that I've still used as advice to this day, even though I've read it a few years ago. A lot of the ideas about human relationships still apply. [^r1] <!-- carnegie -->
 
@@ -19,7 +19,7 @@ The test for Dale Carnegie’s advice was how much of it Luo could recall and us
 
 All three books of [[books/three-body-problem|Liu Cixin’s trilogy]] received five stars, while Baoshu’s related novel The Redemption of Time received three. [^r1] <!-- trilogy -->
 The first volume of Classroom of the Elite occupies a single row, although the accompanying notes follow the series into its second school year. [^r1] <!-- volumes -->
-A tally of shelf entries would therefore undercount the volumes in this particular series. [^r1] <!-- count -->
+Counting rows on the shelf would give the same weight to that entire run of novels as to a single volume of Liu’s trilogy. [^r1] <!-- count -->
 
 ## Comparing catalogs
 
