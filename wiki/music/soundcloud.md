@@ -12,4 +12,6 @@ In the score viewer, listeners can follow the parts assigned to each hand or swi
 ## Visual presentation
 
 The sleeve uses a [[interests/city-skylines|night photograph of Chicago]] that Luo took from the air. [^journey] <!-- cover -->
+The photograph, dated November 20, 2024, shows the street grid breaking off at the edge of Lake Michigan. A band of cloud almost cuts the lights into two separate fields. [^photo-catalog] <!-- night -->
+
 The collection also links to an animation made for Flow, recording 013. [^journey] <!-- flow -->

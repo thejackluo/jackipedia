@@ -1,7 +1,7 @@
 # China in photographs and writing
 
 [[people/jack-luo|Jack Luo]] identifies Shanghai as one of the places where he grew up, alongside Singapore and the San Francisco Bay Area. [^journey] <!-- intro -->
-His record of Shanghai includes an upward view of a canopy on the West Bund. [^journey] <!-- photo -->
+In West Bund Canopy, taken on August 6, 2026, the camera points almost straight up. The curved steelwork of the roof crosses the straight lines of a glass tower behind it. [^photo-catalog] <!-- photo -->
 
 ## A roof and a counter
 

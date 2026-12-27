@@ -153,6 +153,7 @@ def article(key, revisions, photos):
                 ("dreams/great-america", "fragment"): "Great America, closing words",
                 ("dreams/cloud-code-hierarchy", "sessions"): "Cloud Code Hierarchy, opening note",
                 ("books/goodreads", "carnegie"): "Jack Luo, review of How to Win Friends and Influence People",
+                ("writings/biggest-unsolved-question", "question"): "Jack Luo, The Biggest Unsolved Question",
                 ("writings/vivarium", "first-line"): "Opening line of Vivarium, by Jack Luo",
                 ("books/goodreads", "voice"): "Jack Luo, review of The Hard Thing About Hard Things",
                 ("writings/mit-operation-frosh", "voice"): "Jack Luo, Operation Frosh",
@@ -274,6 +275,16 @@ def main():
     log = subprocess.run(["pandoc","--from=markdown-raw_html","--to=html"], input=(ROOT/"log.md").read_text(), text=True, capture_output=True, check=True)
     files["/log.html"] = shell("Editorial log", log.stdout, nav, tab)
     files["/search.html"] = (ROOT / "search.html").read_text()
+    # A preview uses the public lead and one approved image, never source Markdown.
+    previews = {}
+    for row in search:
+        key = row["url"][6:-5]
+        image = photos.get(key, [])
+        previews[row["url"]] = {
+            "title": row["title"], "summary": row["summary"].removeprefix("> "),
+            "image": "/assets/photos/" + image[0]["file"] if image else None,
+        }
+    files["/previews.json"] = json.dumps(previews, ensure_ascii=False)
     files["/search-index.json"] = json.dumps(search, ensure_ascii=False)
     files["/random-articles.js"] = "var JACKIPEDIA_ARTICLES = " + json.dumps([a["url"] for a in search]) + ";\n"
     # Replace only known output from previous editions. No recursive deletion of the web root.

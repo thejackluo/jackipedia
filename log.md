@@ -30,3 +30,9 @@ The new entries include the Goodreads reviews, a separate reading list, the Phil
 ## [2026-12-27] update | How to read Jackipedia
 
 The Jackipedia entry now traces the first twenty writing pages, the December restoration and the link between a reading list and a finished book. Follow the Goodreads example to return to the sentence that mentions the shelf. The writing archive follows the vending machine from a 2023 fragment into the 2025 essay. The Wikipedia editing article explains what a revision history preserves when an edit is later undone.
+
+## [2026-12-27] update | Photographs in context
+
+The New York article now pairs the Queensboro Bridge passage with the photograph that suggested a scene in Vivarium. The Chicago photograph used as a record sleeve appears alongside the piano recordings, and the Shanghai entry shows the canopy on the West Bund. Seven photographs from Luo’s portfolio appear in ten new placements.
+
+On a computer, hover over an article link or reach it with the keyboard to preview its opening. Escape closes the preview. On a phone, tap the link to open its article. Enlarge a photograph to move through the article’s other pictures with the arrow buttons.

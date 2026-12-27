@@ -51,12 +51,44 @@
   ],
   "history/new-york-city": [
     {
+      "file": "gallery-b11.jpg",
+      "caption": "The Walkway to Manhattan, August 8, 2025.",
+      "alt": "Fences narrowing toward the Manhattan skyline, with a lamp overhead",
+      "width": 1200,
+      "height": 1600,
+      "sha256": "89cd642bf69dc42606821ee0b0b37b723a87411bac2fc383a2918ff38e972eec"
+    },
+    {
       "file": "jacks-seafood-nyc.jpg",
       "caption": "A New York storefront photographed at street level.",
       "alt": "Pedestrians below the bright red sign of Jack’s Seafood",
       "width": 960,
       "height": 1280,
       "sha256": "a2db6642d1299db11ec772502bdddab75d25d089158c067534da4c24913cb163"
+    },
+    {
+      "file": "gallery-b03.jpg",
+      "caption": "The Wavy Tower, seen from the High Line in November 2023.",
+      "alt": "Curved bands of glass above the plantings of the High Line",
+      "width": 1200,
+      "height": 1600,
+      "sha256": "7179e0050bc76e74802cdf7a69662aa9922180df7266fb8eb3c8cec38d03f1f6"
+    },
+    {
+      "file": "gallery-b10.jpg",
+      "caption": "The Oculus in late sunlight, July 2025.",
+      "alt": "An orange band of sunlight crossing the ribs of a white roof",
+      "width": 1200,
+      "height": 1600,
+      "sha256": "e5433c1bf4e2371cbd1a5ac7581e7d56e55f8e236b7df272284505daf2dff4bd"
+    },
+    {
+      "file": "gallery-b13.jpg",
+      "caption": "One World Trade Center from Jersey City, December 2025.",
+      "alt": "A boat on the Hudson beneath a broad bank of clouds",
+      "width": 1200,
+      "height": 1600,
+      "sha256": "daa3ebaa8809cc909001368fa69996820d76368165d256247f2a4a70e62158d0"
     }
   ],
   "concepts/hackathon-circuit": [
@@ -87,6 +119,30 @@
       "width": 1169,
       "height": 1377,
       "sha256": "27454ff1e14d89ce7635b928941d303f06c70ed6f03cd76356f4f74993d34446"
+    },
+    {
+      "file": "gallery-b05.jpg",
+      "caption": "Chicago from above, November 2024.",
+      "alt": "Streetlights forming a grid beneath clouds at night",
+      "width": 1200,
+      "height": 1600,
+      "sha256": "33955bf9806c61df1b471ae61613f68dc105a18204c2b77d91af0d876eb0cf28"
+    },
+    {
+      "file": "gallery-b14.jpg",
+      "caption": "Ohio Street Beach, Chicago, June 2026.",
+      "alt": "A tower and a distant Ferris wheel beyond a metal railing at the water’s edge",
+      "width": 1200,
+      "height": 1600,
+      "sha256": "8f1976e594ead939ccab2a30d5e8b3abe090b9684c24a15873f681fd3822fc51"
+    },
+    {
+      "file": "gallery-b16.jpg",
+      "caption": "Looking up on the West Bund in Shanghai.",
+      "alt": "A curving canopy against glass and sky",
+      "width": 1200,
+      "height": 1600,
+      "sha256": "b04e08d69576719740b31ad5b976823be222c2482b3044c29d0e0075b1e7a2aa"
     }
   ],
   "interests/wikimedia-commons": [
@@ -333,6 +389,14 @@
   ],
   "history/china": [
     {
+      "file": "gallery-b16.jpg",
+      "caption": "West Bund Canopy, Shanghai, August 6, 2026.",
+      "alt": "Glass and metal ribs arc across a tower seen from below",
+      "width": 1200,
+      "height": 1600,
+      "sha256": "b04e08d69576719740b31ad5b976823be222c2482b3044c29d0e0075b1e7a2aa"
+    },
+    {
       "file": "commons/mccafe-mobile-china.jpg",
       "caption": "A mobile McCafé in China, 2024.",
       "alt": "A yellow coffee truck parked beside a line of trees",
@@ -349,6 +413,26 @@
       "width": 1031,
       "height": 1459,
       "sha256": "720a5b4f97af57d296eac45d6a9186595b27e54cc3b359a34e577bc469818dab"
+    }
+  ],
+  "writings/vivarium": [
+    {
+      "file": "gallery-b11.jpg",
+      "caption": "The Queensboro Bridge walkway that Luo imagined empty for Vivarium.",
+      "alt": "A fenced path frames the towers of Manhattan",
+      "width": 1200,
+      "height": 1600,
+      "sha256": "89cd642bf69dc42606821ee0b0b37b723a87411bac2fc383a2918ff38e972eec"
+    }
+  ],
+  "music/soundcloud": [
+    {
+      "file": "gallery-b05.jpg",
+      "caption": "Chicago, from the Air at Night, November 20, 2024. Luo used this photograph as a record sleeve.",
+      "alt": "A grid of lights seen through clouds from an airplane",
+      "width": 1200,
+      "height": 1600,
+      "sha256": "33955bf9806c61df1b471ae61613f68dc105a18204c2b77d91af0d876eb0cf28"
     }
   ]
 }
