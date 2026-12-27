@@ -1,0 +1,154 @@
+{
+  "people/jack-luo": [
+    {
+      "file": "jack-main.jpg",
+      "caption": "Jack Luo",
+      "alt": "Luo standing outdoors with his arms folded",
+      "width": 320,
+      "height": 320,
+      "sha256": "cbee17ebd04eb8aed2a23113b78b2a0b47624169e2c2380f8caa5512d3fa2b2d"
+    }
+  ],
+  "projects/jackipedia": [
+    {
+      "file": "jack-main.jpg",
+      "caption": "Jack Luo, author of Jackipedia",
+      "alt": "Portrait of Jack Luo",
+      "width": 320,
+      "height": 320,
+      "sha256": "cbee17ebd04eb8aed2a23113b78b2a0b47624169e2c2380f8caa5512d3fa2b2d"
+    }
+  ],
+  "writings/limbinal": [
+    {
+      "file": "jack-neon-rain.jpg",
+      "caption": "A photograph from Luo’s archive with the wet pavement catching the lights behind him.",
+      "alt": "Luo crouches on a road lit by pink and blue reflections",
+      "width": 966,
+      "height": 1280,
+      "sha256": "844cf5946adf3c1081eed2d204997bb2e018974b7eabdfe6af30e7ef518b30ec"
+    }
+  ],
+  "history/boston": [
+    {
+      "file": "mit-rabbit.jpg",
+      "caption": "A rabbit on the MIT campus in Cambridge.",
+      "alt": "A rabbit on a stretch of brick pavement at night",
+      "width": 960,
+      "height": 1280,
+      "sha256": "fc6e7e1d9b5960a177a1d9329f2a0de840071facc94f5ac6b90032dce3fe9cc0"
+    }
+  ],
+  "history/georgia-tech-era": [
+    {
+      "file": "georgia-tech-football.jpg",
+      "caption": "A view across the stands at Georgia Tech.",
+      "alt": "A football field with the city visible beyond the stands",
+      "width": 960,
+      "height": 1280,
+      "sha256": "2d11ef9396e9602742794bed4b26436b0cd1febe7d0ad7e6db1698912ba1522f"
+    }
+  ],
+  "history/new-york-city": [
+    {
+      "file": "jacks-seafood-nyc.jpg",
+      "caption": "A New York storefront photographed at street level.",
+      "alt": "Pedestrians below the bright red sign of Jack’s Seafood",
+      "width": 960,
+      "height": 1280,
+      "sha256": "a2db6642d1299db11ec772502bdddab75d25d089158c067534da4c24913cb163"
+    }
+  ],
+  "concepts/hackathon-circuit": [
+    {
+      "file": "berkeley-hackathon.jpg",
+      "caption": "The Berkeley AI Hackathon, June 2024.",
+      "alt": "A group gathered at the University of California, Berkeley sign",
+      "width": 800,
+      "height": 600,
+      "sha256": "4866f7a27b302f6ad11615e713918bef4ec5e20cad9d41f04c954329cb862d40"
+    }
+  ],
+  "interests/anime": [
+    {
+      "file": "commons/anime-expo-2022.jpg",
+      "caption": "The opening crowd at Anime Expo in Los Angeles, 2022.",
+      "alt": "Convention attendees filling the lobby below the glass roof",
+      "width": 3456,
+      "height": 3430,
+      "sha256": "90b926eda23212cdfcfa3cb0b7d1c0576d26b7fa63b67ee29ff74e44c86e9d5e"
+    }
+  ],
+  "interests/city-skylines": [
+    {
+      "file": "commons/stealing-the-t.jpg",
+      "caption": "Truist Plaza, Atlanta. The first T is missing from the sign.",
+      "alt": "The letters RUIST on the crown of a skyscraper",
+      "width": 1169,
+      "height": 1377,
+      "sha256": "27454ff1e14d89ce7635b928941d303f06c70ed6f03cd76356f4f74993d34446"
+    }
+  ],
+  "interests/wikimedia-commons": [
+    {
+      "file": "commons/georgia-tech-football-2025.jpg",
+      "caption": "Georgia Tech playing Virginia Tech in Atlanta, October 2025.",
+      "alt": "A stadium viewed from the stands behind one end of the field",
+      "width": 1393,
+      "height": 1855,
+      "sha256": "496a43a8d75cb7d41d4ae90d5887684de090149ad3070db7f8d3712fce6c3d9b"
+    },
+    {
+      "file": "commons/mccafe-mobile-china.jpg",
+      "caption": "A mobile McCafé in China, 2024.",
+      "alt": "A yellow coffee truck parked beside a line of trees",
+      "width": 1393,
+      "height": 1855,
+      "sha256": "1d4280e80db1abe13dafc48b849c87ca4bcd94e1fab09986963c7a4bbafb0b88"
+    },
+    {
+      "file": "commons/kfc-food-truck.jpg",
+      "caption": "A food truck on a university campus, 2025.",
+      "alt": "A cyclist passing a red and white KFC trailer",
+      "width": 1393,
+      "height": 1855,
+      "sha256": "daae84407d9f45f61a9c9639bcd267aa98ba9be259aa9fdfd6de04aa975e4598"
+    },
+    {
+      "file": "commons/michelin-star-dish.jpg",
+      "caption": "A course at Gucci Osteria, Beverly Hills, June 2022.",
+      "alt": "A crisp lattice resting on the center of a white plate",
+      "width": 3000,
+      "height": 3516,
+      "sha256": "309bf508ebf763a7a970f6cadec434367a0a87829bf542c72efb158c5a912f58"
+    },
+    {
+      "file": "commons/humanoid-robot-boxing.png",
+      "caption": "A robot boxing exhibition, November 2025.",
+      "alt": "Two humanoid robots facing one another through a mesh fence",
+      "width": 1031,
+      "height": 1459,
+      "sha256": "720a5b4f97af57d296eac45d6a9186595b27e54cc3b359a34e577bc469818dab"
+    }
+  ],
+  "concepts/wikipedia-editing": [
+    {
+      "file": "commons/stealing-the-t.jpg",
+      "caption": "The missing letter on Truist Plaza in Atlanta, November 2025.",
+      "alt": "Truist Plaza with the first letter absent from its sign",
+      "width": 1169,
+      "height": 1377,
+      "sha256": "27454ff1e14d89ce7635b928941d303f06c70ed6f03cd76356f4f74993d34446"
+    }
+  ],
+  "projects/vify-ai": [
+    {
+      "file": "berkeley-hackathon.jpg",
+      "caption": "The Berkeley AI Hackathon where the team built Vify.ai.",
+      "alt": "Participants gathered at the campus entrance in Berkeley",
+      "width": 800,
+      "height": 600,
+      "sha256": "4866f7a27b302f6ad11615e713918bef4ec5e20cad9d41f04c954329cb862d40"
+    }
+  ]
+}

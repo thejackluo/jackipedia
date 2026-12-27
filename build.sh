@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Compile only reviewed articles. Never walk the vault or change Git state."""
 from collections import defaultdict
+from illustrations import reviewed, sidebar, figure
 from html import escape
 import json
 import os
@@ -10,13 +11,13 @@ import subprocess
 
 ROOT = Path(__file__).resolve().parent
 OUT = Path(os.environ.get("JACKIPEDIA_OUT", "/var/www/jackipedia")).resolve()
-if OUT in (ROOT, ROOT / "wiki", Path("/")) or OUT in ROOT.parents:
+if OUT in (ROOT, Path("/")) or OUT in ROOT.parents or any(d == OUT or d in OUT.parents for d in (ROOT / "wiki", ROOT / "assets", ROOT / "raw", ROOT / ".git")):
     raise ValueError("Use a separate output directory")
 TEMPLATE = (ROOT / "template.html").read_text()
 SOURCES = json.loads((ROOT / "sources.json").read_text())
 SLUG = r"[a-z0-9-]+/[a-z0-9-]+"
 LINK = re.compile(r"\[\[(" + SLUG + r")\|([^\[\]]+)\]\]")
-POINT = re.compile(r"(.+?[.?!]) ((?:\[\^[a-z0-9-]+\])+?) <!-- ([a-z0-9-]+) -->")
+POINT = re.compile(r"(.+?[.?!][\"”]?) ((?:\[\^[a-z0-9-]+\])+?) <!-- ([a-z0-9-]+) -->")
 CATALOG = {}
 ARTICLES = {}
 INCOMING = defaultdict(list)
@@ -103,9 +104,11 @@ def recent(key):
     return [s.split() for s in r.stdout.splitlines() if re.fullmatch(r"[0-9a-f]+ \d{4}-\d\d-\d\d", s)]
 
 
-def article(key, revisions):
+def article(key, revisions, photos):
     parts, refs, topics = ARTICLES[key]
-    body, paragraph, sentences = [], [], []
+    body, paragraph, sentences = [sidebar(key, photos, CATALOG, link)], [], []
+    headings = [part[3:] for part in parts if isinstance(part, str) and part]
+    section = 0
 
     def flush():
         if paragraph:
@@ -116,13 +119,32 @@ def article(key, revisions):
         if isinstance(part, str):
             flush()
             if part:
-                body.append("<h2>" + escape(part[3:]) + "</h2>")
+                if section == 0 and len(headings) >= 2:
+                    entries = [(f"section-{i}", name) for i, name in enumerate(headings, 1)]
+                    if len(photos.get(key, [])) > 1:
+                        entries.append(("gallery", "Gallery"))
+                    entries.extend([("connections", "In other articles"), ("references", "References")])
+                    links = "".join(f'<li><a href="#{target}">{escape(name)}</a></li>' for target, name in entries)
+                    body.append(f'<details class="toc" open><summary>Contents</summary><ol>{links}</ol></details>')
+                section += 1
+                body.append(f'<h2 id="section-{section}">{escape(part[3:])}</h2>')
             continue
         pid, text, nums = part
+        if text.startswith("> "):
+            flush()
+            text = text[2:]
+            cite = "".join(f'<a href="#ref-{n}" aria-label="Reference {n}">[{n}]</a>' for n in nums)
+            credit = "Opening line of Vivarium, by Jack Luo" if key == "writings/vivarium" and pid == "first-line" else "From the earlier Jackipedia entry"
+            body.append(f'<blockquote class="original"><span id="p-{pid}" class="point">{safe_inline(text, key)}<sup>{cite}</sup></span><cite>{credit}</cite></blockquote>')
+            sentences.append(plain(text))
+            continue
         cite = "".join(f'<a href="#ref-{n}" aria-label="Reference {n}">[{n}]</a>' for n in nums)
         paragraph.append(f'<span id="p-{pid}" class="point">{safe_inline(text, key)}<sup>{cite}</sup></span>')
         sentences.append(plain(text))
     flush()
+    if len(photos.get(key, [])) > 1:
+        gallery = ''.join(figure(item) for item in photos[key][1:])
+        body.append('<h2 id="gallery">Gallery</h2><div class="gallery">' + gallery + '</div>')
     if topics:
         body.append('<nav class="topics" aria-label="Linked topics"><b>Topics</b> ' + ' · '.join(link(d) for d in topics) + '</nav>')
     points = []
@@ -157,6 +179,7 @@ def shell(title, html, nav, tab):
 
 def main():
     load()
+    photos, copies = reviewed(ROOT, OUT, CATALOG)
     translations = json.loads((ROOT / "translations.json").read_text())
     if translations.keys() - CATALOG.keys():
         raise ValueError("Translation missing a canonical article")
@@ -173,7 +196,7 @@ def main():
     for k, title in CATALOG.items():
         revisions = recent(k)
         changes.extend((date, sha, k) for sha, date in revisions)
-        body, sentences, n = article(k, revisions)
+        body, sentences, n = article(k, revisions, photos)
         points += n
         count += len(sentences)
         tabs = '<a class="tab active" href="#article">Article</a>'
@@ -197,6 +220,16 @@ def main():
                            cat=k.split("/")[0], tags=", ".join(CATALOG[t] for t in ARTICLES[k][2])))
     home = f"""<h1>Jackipedia</h1>
 <p class="lead">An encyclopedia of {link('people/jack-luo', 'Jack Luo’s')} software, writing and creative work. Explore {len(search)} articles or follow a sentence to the subject it describes.</p>
+<div class="front">
+<section><h2>Featured article</h2>
+<p>Why can a difficult game hold someone’s attention long after a much easier job has become tiresome?</p>
+<p>In {link('philosophy/walk-in-the-park-framework','The Walk in the Park reflection')}, Luo looks for an answer in the way a player can see progress. In {link('interests/factorio','Factorio')}, a row of idle furnaces gives the player a choice. Follow the empty belt back to the mine or the full one to the machines that use the iron?</p>
+<p><b>{link('philosophy/walk-in-the-park-framework','Read the full article')}</b></p></section>
+<section><h2>From the photograph archive</h2>
+{figure(photos['interests/city-skylines'][0])}
+<p>Look closely at the top of the tower. What happens to a familiar landmark when one letter disappears?</p>
+<p>{link('interests/city-skylines','City photography')} · {link('interests/wikimedia-commons','More photographs')}</p></section>
+</div>
 <h2>Where to start</h2>
 <div class="routes">
 <section><h3>What should an assistant remember?</h3><p>Start with {link('projects/rolo')}, a search for a forgotten name. Follow {link('concepts/agent-memory','agent memory')} to {link('projects/juno')}, where the thing worth remembering is how to do a job.</p></section>
@@ -230,7 +263,13 @@ def main():
         target = OUT / route[1:]
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(doc)
-    print(f"{len(search)} articles, {count} sourced sentences, {points} reverse links, {len(files)} outputs in {OUT}")
+    for target, data in copies.items():
+        target.parent.mkdir(parents=True, exist_ok=True)
+        if not target.exists():
+            with target.open("xb") as f:
+                f.write(data)
+    print(f"{len(copies)} reviewed original images")
+    print(f"{len(search)} articles, {count} sourced passages, {points} reverse links, {len(files)} outputs in {OUT}")
 
 
 if __name__ == "__main__":

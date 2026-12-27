@@ -297,7 +297,7 @@ async function runSearch(query) {
     var summaryL = (item.summary || '').toLowerCase();
     var bodyL = (item.body || '').toLowerCase();
     var tagsL = (item.tags || '').toLowerCase();
-    var score = 0;
+    var score = titleL === queryL ? 1000 : 0;
     var allMatch = true;
 
     for (var j = 0; j < terms.length; j++) {

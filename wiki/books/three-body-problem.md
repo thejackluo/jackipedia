@@ -1,6 +1,7 @@
 # The Three-Body Problem
 
 The Three-Body Problem is the first volume in Liu Cixin’s Remembrance of Earth’s Past trilogy. [^three] <!-- intro -->
+Ken Liu translated the novel into English, with the English edition appearing in 2014. [^three] <!-- translation -->
 According to the earlier Jackipedia [[books/index|reading notes]], Luo read Liu Cixin’s trilogy in September and October 2024 after watching the television adaptation. [^three] <!-- reading -->
 
 ## The puzzle

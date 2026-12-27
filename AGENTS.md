@@ -1,3 +1,9 @@
+## Preservation and illustration · 2026-12-27
+
+Keep the photos, original prose, translations and unfinished pages. Start with `python3 preservation.py --queue` and **pick a draft to improve**. Read the matching original before editing. Follow EDITORIAL.md for the review checklist. Never mass-replace a finished article with a summary. Make additive edits, retain the best language, and keep stub bodies out of public output until reviewed. A hidden draft still exists in a public Git repository. Keep personal notes in the private Second Brain.
+
+Run `python3 preservation.py` in a full checkout and `python3 test_edition.py`. Inspect desktop and phone output. Preserve the classic encyclopedia layout, including the table of contents, thumbnail captions, infoboxes, blue links, references and featured article. Keep search, mobile navigation and dark mode functional.
+
 ## Public edition · 2026-12-27
 
 Read EDITORIAL.md before editing. The public publication rules and sentence format there supersede the old private ingestion and page examples below. This repository is public, including raw files and unlisted pages. Keep private inputs out of it. Edit the reviewed catalog, cite public evidence, run the edition tests and append a dated entry to log.md. Treat old examples only as historical context.
