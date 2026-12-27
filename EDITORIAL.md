@@ -1,5 +1,25 @@
 # Editing Jackipedia
 
+## 2026-12-27 | Illustrated edition and preservation
+
+The source before this pass is `420d395bf5d6554f367d5fcdc63e71e7c2dd23f7`. The intact pre-rewrite edition is pinned in preservation.py at `fa98f84c43f6a3a3fbab5e928d409234453bb7da`. It contains 144 article files, with 131 image references to 111 distinct paths. Some image paths were already broken. Do not infer the number of valid photographs from the path count.
+
+### Where a new editor should begin
+
+1. Run `python3 preservation.py --queue` locally. It lists omitted articles, translations and redirects, then short articles worth developing. Leave this list out of the website. The 83 files outside the English catalog include many things besides stubs.
+2. Read the file and compare it with `python3 preservation.py --original writings/vivarium`, substituting the actual slug. In a full clone this recovers the whole article, including its original wording, tables and photo placements. Redirects and old translations may have source text worth keeping. Never reset the working tree to recover an article.
+3. For an unfinished public subject, verify an original source, explain a concrete detail in context, and add a sentence from a related article that makes sense on its own. Preserve the title history, voice, precise examples and existing point IDs. Avoid attributing a previous editor’s opinion to Jack. Use a line beginning with `> ` for an exact passage from the earlier entry, followed by a source and point ID. Keep biographical claims out of interpretation. Retain drafts in place even when they cannot be published.
+4. Review privacy before changing the catalog, including translations and image metadata. A source file in this repository is publicly accessible even if omitted from the website. Do not put private material into a new draft. Keep unpublished pages out of index.md, search, random, links, photographs and the navigation. For a previously served URL, keep its route in retired.txt. Placeholder pages carry no draft content. Check the redirect map before promoting an old slug.
+5. Keep images at their original paths. Run `python3 preservation.py --photos` to inspect placements locally. Review the actual pixels, source, licensing, alt text, metadata and surroundings before adding a record to illustrations.json. Preserve the original when a file is invalid. The old roof.jpg contains HTML. Do not copy whole folders, show private screenshots or change an existing photo to satisfy a hash. The first image is the thumbnail and subsequent images form a gallery. An image can appear on several pages.
+6. In a full checkout run `python3 preservation.py`, `python3 test_edition.py` and a clean build into a fresh output directory. Compare old and new Git paths and review the rendered page. Check both themes, narrow screens, keyboard navigation, enlarge and close, section jumps and source links. Use a new staging directory because an old web root can contain files outside the current catalog. Keep prior data backed up separately.
+7. End each pass with a dated log entry and handoff. Record the source revision, material restored or held back, checks, unresolved evidence and deployment status. Repository history is separate from a host deployment.
+
+### This pass
+
+The illustrated edition has 77 English articles, seven translated summaries, 476 cited passages and 286 contextual links. A passage can contain multiple sentences in an original quotation. Thirteen distinct reviewed files supply 17 image placements including the homepage. Twelve articles gained text and nine passages were preserved verbatim. Additional presentations include five infoboxes, a photograph gallery, tables of contents and a featured article on the main page. Existing paths, archived versions, photos and drafts remain intact.
+
+The next pass should check the original primary text for the shorter book and essay entries, compare older translations with the reviewed summaries and evaluate more non-sensitive photos. Check historical references for stale filenames and HTML masquerading as an image. The new editorial tools do not publish the recovery list or expose the old revisions on the site. Live host deployment remains unverified.
+
 ## 2026-12-27 | First sentence-linked edition
 
 This edition starts from fa98f84c43f6a3a3fbab5e928d409234453bb7da. The revision in Git and the version served by a web server must be checked separately. See log.md for reader-facing changes.

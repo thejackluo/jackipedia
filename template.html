@@ -671,6 +671,76 @@ details summary { cursor:pointer; color:var(--link); }
  #topbar #search-form {min-width: 0;}
  #content article > p:first-of-type {font-size:1.12rem;}
 }
+/* Classic reading layout */
+:root { --panel-green:#f5fffa; --title-green:#cef2e0; --panel-blue:#f5faff; --title-blue:#cedff2; --frame:#a2a9b1; }
+[data-theme="light"] { --link:#0645ad; --link-visited:#5a3696; }
+[data-theme="dark"] { --panel-green:#192926; --title-green:#224539; --panel-blue:#192530; --title-blue:#263e58; --frame:#56636e; }
+#topbar .site-name { font:small-caps bold 1.6rem Georgia,serif; letter-spacing:-.03em; }
+#topbar .site-name span {color:inherit}
+#sidebar { background:linear-gradient(to bottom,var(--bg),var(--sidebar-bg) 220px);width:176px; }
+#sidebar .nav-heading { font:normal .78rem Arial,sans-serif; text-transform:none; letter-spacing:0; padding:8px 2px 3px; margin:0 11px 4px; border-bottom:1px solid var(--border); }
+#sidebar a { line-height:1.35; padding:3px 13px; }
+#content { max-width:1000px; }
+#content article,#content .lead {max-width:none;}
+#content h1 {font:normal 2rem/1.2 Georgia,serif;margin-bottom:.4em;}
+#content h2 { font:normal 1.5rem/1.3 Georgia,serif; margin-top:1.05em;overflow:hidden; }
+#content p,#content article>p:first-of-type,#content .lead,#content .connections,.directory {font:1rem/1.64 Arial,sans-serif;}
+#content p {margin:.65em 0;}
+#content .lead {font-size:1.05rem;}
+#content .topics {clear:both; background:var(--bg-secondary);border:1px solid var(--frame);padding:.35rem .65rem;}
+#content .references {font-size:.85rem;}
+#content .references li {margin-bottom:.4rem;}
+#content .origin {font-size:.8rem;}
+article {display:flow-root}
+.toc { width:fit-content; max-width:100%; margin:1rem 0; padding:.45rem 1.1rem .45rem .75rem; border:1px solid var(--frame);background:var(--bg-secondary);font:.91rem/1.55 Arial,sans-serif;overflow:auto;}
+.toc summary {text-align:center; font-weight:bold; color:var(--text);cursor:pointer;}
+.toc ol {margin:.35rem 0 0 1.35rem;padding:0;font:inherit;}
+.toc li {margin:.08rem 0;}
+.infopanel {float:right;clear:right;width:min(32%,258px);margin:.45rem 0 1.1rem 1.55rem;padding:5px;background:var(--bg-secondary);border:1px solid var(--frame);font:.86rem/1.4 Arial,sans-serif;}
+.infopanel>strong {display:block;text-align:center;font-size:1.06rem;background:var(--title-blue);padding:.3rem .4rem;margin-bottom:.35rem;}
+.infopanel dl {display:grid;grid-template-columns:auto 1fr;gap:.45rem .65rem;padding:.35rem;margin:.3rem 0 0;}
+.infopanel dt {font-weight:bold;}
+.infopanel dd {margin:0;}
+#content figure.thumb,figure.thumb {margin:0;padding:0;font: .82rem/1.45 Arial,sans-serif;}
+#content .thumb img,.thumb img {width:100%;height:auto;display:block;object-fit:contain;max-height:21rem;border:0;margin:0;background:transparent;}
+#content .thumb figcaption,.thumb figcaption {text-align:left;color:var(--text);font:inherit;margin:.3rem .18rem 0;}
+.thumb small {display:block;color:var(--text-muted);font-size:.73rem;margin-top:.2rem;}
+.enlarge {display:block;cursor:zoom-in;}
+.gallery {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr));gap:.7rem;clear:both;margin:1em 0;}
+#content .gallery .thumb,.gallery figure.thumb {border:1px solid var(--frame);background:var(--bg-secondary);padding:5px;}
+#content .gallery .thumb img,.gallery .thumb img {height:175px;}
+blockquote.original {font:1.13rem/1.54 Georgia,serif;color:var(--text);border:0;border-left:3px solid var(--frame);padding:.15em 1em;margin:1.25em 0 1.25em 1em;background:transparent;overflow:hidden;}
+.original cite {display:block;margin-top:.45em;font:.79rem/1.45 Arial,sans-serif;color:var(--text-muted);}
+.front {display:grid;grid-template-columns:1fr 1fr;gap:.65rem;margin:1.25rem 0;}
+.front section {background:var(--panel-green);border:1px solid var(--title-green);padding:.55rem .8rem;display:flow-root;}
+.front section+section {background:var(--panel-blue);border-color:var(--title-blue);}
+#content .front h2,.front h2 {background:var(--title-green);font:bold 1.07rem/1.3 Arial,sans-serif;border:1px solid var(--frame);padding:.25rem .55rem;margin:0 0 .65rem;}
+#content .front section+section h2,.front section+section h2 {background:var(--title-blue);}
+#content .front p,.front p {font:.96rem/1.57 Arial,sans-serif;}
+#content .front .thumb,.front figure.thumb {width:42%;float:right;margin:.15rem 0 .3rem .7rem;}
+#content .front figcaption,.front figcaption {font-size:.76rem;}
+dialog.viewer {background:var(--bg);color:var(--text);max-width:95vw;width:fit-content;max-height:94vh;border:1px solid var(--frame);padding:.8rem;margin:auto;}
+.viewer::backdrop { background:rgba(0,0,0,.8); }
+.viewer img {display:block;max-width:87vw;max-height:73vh;margin:auto;object-fit:contain;}
+.viewer button {float:right;padding:.4rem .65rem;margin:.6rem 0 0 .5rem;cursor:pointer;color:var(--link);background:var(--bg-secondary);border:1px solid var(--frame);}
+.viewer p {font:.9rem/1.5 Arial,sans-serif;margin:.75rem 0 0;max-width:70ch;}
+@media(max-width:900px){.front{grid-template-columns:1fr;}#content .front .thumb,.front figure.thumb{max-width:150px;}}
+@media(max-width:768px){#sidebar {width:240px;}}
+@media(max-width:620px){
+ #topbar .site-name {font-size:1.24rem;}
+ article:has(.infopanel) {display:flex;flex-direction:column;}
+ article:has(.infopanel)>h1 {order:-3;}
+ article:has(.infopanel)>a[lang] {order:-2;}
+ article:has(.infopanel)>p:first-of-type {order:-1;}
+ #content h1 {font-size:1.85rem;}
+ #content h2 {font-size:1.38rem;}
+ .infopanel {float:none;width:min(100%,315px);margin:.9rem auto;}
+ #content .infopanel .thumb img,.infopanel .thumb img{max-height:228px;}
+ .infopanel dl {font-size:.82rem;gap:.2rem .7rem;}
+ .gallery {grid-template-columns:repeat(2,minmax(0,1fr));}
+ #content .gallery .thumb img,.gallery .thumb img{height:145px;}
+ blockquote.original {margin-left:.3em;}
+}
 </style>
 </head>
 <body>
@@ -749,7 +819,7 @@ details summary { cursor:pointer; color:var(--link); }
 
 <!-- Footer -->
 <div id="footer">
-  Jackipedia &mdash; Jack Luo's personal knowledge wiki &nbsp;|&nbsp;
+  Jackipedia · The public encyclopedia of Jack Luo’s work &nbsp;|&nbsp;
   <a href="/meta/history.html">Recent changes</a> &nbsp;|&nbsp;
   <a href="/log.html">Log</a> &nbsp;|&nbsp;
   Public edition
@@ -813,6 +883,25 @@ function openTarget(){
 }
 window.addEventListener('hashchange',openTarget);
 openTarget();
+</script>
+<dialog class="viewer" aria-label="Photograph"><img alt=""><button type="button">Close</button><p></p></dialog>
+<script>
+(function(){
+  const dialog = document.querySelector('dialog.viewer');
+  if (!dialog || !dialog.showModal) return;
+  document.addEventListener('click', function(event){
+    const link = event.target.closest('a.enlarge');
+    if (!link || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    event.preventDefault();
+    const original = link.querySelector('img'), image = dialog.querySelector('img');
+    image.src = original.src;
+    image.alt = original.alt;
+    dialog.querySelector('p').textContent = link.nextElementSibling.firstChild.textContent;
+    dialog.showModal();
+  });
+  dialog.querySelector('button').onclick = function(){dialog.close()};
+  dialog.onclick = function(event){if(event.target === dialog)dialog.close()};
+})();
 </script>
 </body>
 </html>

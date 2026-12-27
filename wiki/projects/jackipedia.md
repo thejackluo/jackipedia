@@ -2,6 +2,7 @@
 
 Jackipedia is [[people/jack-luo|Jack Luo]]’s public encyclopedia of projects, writing and creative work. [^wiki] <!-- intro -->
 Luo dates the project to April 2026 and describes wanting to follow links through his own writing in much the same way he browsed Wikipedia. [^journey] <!-- origin -->
+The original aim was a permanent record organized by topic, with links from each article to the other pages needed to understand it. [^oldwiki] <!-- aim -->
 Luo’s [[concepts/wikipedia-editing|Wikipedia contributions]] also concern the way a reader follows a subject through a larger collection of information. [^edits][^journey] <!-- contrib -->
 
 ## From notes to pages

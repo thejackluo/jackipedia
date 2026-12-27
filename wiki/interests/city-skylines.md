@@ -4,6 +4,13 @@
 His descriptions often single out one feature that makes a location recognizable, such as the edge of a lake or a roof visible above the surrounding buildings. [^journey] <!-- motif -->
 A view of Technology Square on [[interests/wikimedia-commons|Wikimedia Commons]] records the development of two towers on the Georgia Tech campus. [^commons][^commonslist] <!-- commons -->
 
+> The skyline is the promise. The street is the reality. [^skyline] <!-- promise -->
+
+The distinction is visible in a picture of Truist Plaza in Atlanta. [^commonslist] <!-- tower -->
+From a distance the stepped crown identifies the tower. [^commonslist] <!-- tower-detail -->
+Look just below the crown and the sign reads “RUIST”, with a gap where the first T belongs. [^commonslist] <!-- letter -->
+The earlier [[interests/wikimedia-commons|Commons catalog]] dates this photograph to November 2025. [^commonslist] <!-- date -->
+
 ## Views from above and below
 
 A November 2024 photograph taken above Chicago places a grid of streetlights against dark water and later became the sleeve for Luo’s [[music/soundcloud|recordings]]. [^journey] <!-- chicago -->
