@@ -10,3 +10,6 @@ Luo also participated in the fourth season of [[concepts/buildspace|Buildspace]]
 [[projects/jackputer|Jackputer]] makes the structure of a working circuit available for inspection, down to the gates used to build it. [^jackputer] <!-- design -->
 [[projects/weave|Weave]] records practice at a different scale, attaching a short piece of evidence to an action someone has agreed to repeat. [^weave] <!-- practice -->
 A tutor with [[concepts/agent-memory|memory]] would need to retain which problems a learner could solve independently to make the same distinction over time. [^remember] <!-- tutor -->
+
+[[concepts/y-combinator|Y Combinator]]’s Demo Day is one setting in which a short presentation has to introduce a company to potential investors. [^yc] <!-- yc-example -->
+A [[history/chatgpt-senior-year|conversational tutor]] can offer a second explanation on request, but a new problem gives the learner a way to test what the explanation accomplished. [^gpt][^remember] <!-- chatgpt-tutor -->

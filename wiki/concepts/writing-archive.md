@@ -16,3 +16,5 @@ In a later account, Luo describes tests of [[projects/juno|Juno]] and the struct
 The [[writings/philmont-2019|Philmont travel journal]] organizes a trek around the practical problems that arose along the route. [^trek] <!-- trek -->
 In [[writings/dear-dear-jack|Dear Dear Jack]], the narrator imagines the consequences of taking a different path through school. [^letter] <!-- letter -->
 [[writings/limbinal|Liminal]] and [[writings/vivarium|Vivarium]] form a separate strand of Luo’s writing that readers can explore in illustrated form. [^journey] <!-- fiction -->
+
+The [[dreams/index|dream writing]] ranges from a short account of adopting a cat to an essay that brings three separate episodes into one argument. [^writing] <!-- dreams -->

@@ -61,9 +61,10 @@ class Edition(unittest.TestCase):
         self.addCleanup(tmp.cleanup)
         self.base = Path(tmp.name)
         for fn in ("index.md", "log.md", "sources.json", "translations.json", "retired.txt",
-                   "build.sh", "template.html", "search.html", "illustrations.py", "illustrations.json"):
+                   "build.sh", "template.html", "search.html", "illustrations.py", "illustrations.json", "review-73.json"):
             shutil.copy(ROOT / fn, self.base)
         shutil.copytree(ROOT / "wiki", self.base / "wiki")
+        shutil.copytree(ROOT / "reviewed", self.base / "reviewed")
         self.pictures = {}
         for group in json.loads((ROOT / "illustrations.json").read_text()).values():
             for item in group:
@@ -78,6 +79,9 @@ class Edition(unittest.TestCase):
                               env=dict(os.environ, JACKIPEDIA_OUT=str(self.out)))
 
     def test_graph_and_boundaries(self):
+        for row in json.loads((self.base / "review-73.json").read_text()):
+            raw = self.base / "wiki" / (row["key"] + ".md")
+            raw.write_text("never-print-this-marker")
         for name in ["raw/notes.md", "wiki/projects/unlisted.md", "assets/no.txt"]:
             p = self.base / name
             p.parent.mkdir(exist_ok=True)
@@ -122,6 +126,37 @@ class Edition(unittest.TestCase):
             self.assertGreaterEqual(len(pages[route].points), 3)
         self.assertEqual(sum(len(p.bullets) for p in pages.values()), int(re.search(r"(\d+) reverse links", r.stdout)[1]))
 
+    def test_archive_review(self):
+        rows = json.loads((self.base / "review-73.json").read_text())
+        self.assertEqual([r["id"] for r in rows], list(range(1, 74)))
+        restored = {r["key"] for r in rows if r["decision"] == "restore"}
+        self.assertEqual(restored, {p.relative_to(self.base / "reviewed").as_posix()[:-3]
+                                    for p in (self.base / "reviewed").rglob("*.md")})
+        result = self.build()
+        self.assertEqual(result.returncode, 0, result.stderr)
+        listed = (self.out / "index.html").read_text()
+        for row in rows:
+            key = row["key"]
+            raw = (self.base / "wiki" / (key + ".md")).read_bytes()
+            self.assertEqual(hashlib.sha256(raw).hexdigest(), row["original_sha256"], key)
+            path = "wiki/" + key + ".html"
+            page = (self.out / path).read_text()
+            self.assertEqual("noindex" in page, key not in restored, key)
+            self.assertEqual(path in listed, key in restored, key)
+            if key not in restored:
+                self.assertNotIn("<article", page)
+        self.assertGreaterEqual(sum(len(Page(f).images) for f in self.out.rglob("*.html")), 40)
+
+    def test_missing_review_never_falls_back(self):
+        path = self.base / "reviewed/books/goodreads.md"
+        path.unlink()
+        self.assertNotEqual(self.build().returncode, 0)
+        self.assertFalse(self.out.exists())
+        ledger = self.base / "review-73.json"
+        ledger.write_text(json.dumps(json.loads(ledger.read_text())[1:]))
+        self.assertIn("invalid archive review", self.build().stderr)
+        self.assertFalse(self.out.exists())
+
     def test_hidden_sources_and_preserved_passages(self):
         parked = set((ROOT / "retired.txt").read_text().splitlines())
         historic_only = {"history/ucsc-era", "people/social-profiles", "people/heath-sun"}
@@ -141,9 +176,9 @@ class Edition(unittest.TestCase):
             for term in terms:
                 self.assertIn(term, page)
         self.assertEqual(self.build().returncode, 0)
-        held = self.out / "wiki/dreams/index.html"
+        held = self.out / "wiki/fitness/weight-loss-tracker.html"
         self.assertIn("noindex", held.read_text())
-        self.assertNotIn("dreams/index", (self.out / "index.html").read_text())
+        self.assertNotIn("fitness/weight-loss-tracker", (self.out / "index.html").read_text())
 
     def test_changed_photo_stops_build_and_preserves_old_output(self):
         path = "assets/photos/jack-main.jpg"

@@ -6,3 +6,5 @@ The earlier Jackipedia event page has 2025 in its filename, but its heading and 
 ## Coverage
 
 Luo’s account of the [[writings/ces-2026-nvidia-keynote|NVIDIA keynote]] centers on how the role of a model changes the way developers design an application. [^keynote] <!-- theme -->
+
+The [[projects/ces-2025|CES group project]] included a registration guide for attendees, a separate undertaking from the technical account of the keynote. [^r55][^journey] <!-- group -->

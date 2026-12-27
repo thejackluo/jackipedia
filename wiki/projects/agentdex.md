@@ -7,3 +7,5 @@ The April entry mentions both AgentDex and Rolo, and [[people/jack-luo|Jack Luo]
 
 The February entry in Luo’s timeline describes the original search problem, while the Rolo team places the beginning of its work in early March. [^journey][^log] <!-- milestones -->
 These accounts describe different milestones and leave the precise date of the naming change open. [^oldcrm][^log] <!-- date -->
+
+The [[concepts/agent-x-launch|Agent X launch plan]] describes how the team intended to introduce the contact manager through a waitlist and an announcement. [^r2] <!-- announcement -->

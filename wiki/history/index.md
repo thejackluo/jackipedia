@@ -12,3 +12,5 @@ In 2024 Luo worked on [[projects/vify-ai|Vify.ai]] and [[projects/arkos|ARKOS]] 
 The 2025 entries include [[projects/magk-excel|MAGK Excel]], [[projects/weave|Weave]] and the return to the manuscript that became [[writings/limbinal|Liminal]]. [^journey] <!-- work -->
 The first four months of 2026 include [[projects/agent-school|Agent School]], the idea for [[projects/rolo|Rolo]] and the creation of [[projects/jackipedia|Jackipedia]]. [^journey] <!-- spring -->
 Later entries describe [[projects/jackputer|Jackputer]], [[projects/asymmetry|Asymmetry]] and the [[projects/t-run|T Run]] route planner. [^journey] <!-- fall -->
+
+The [[history/travel|travel collection]] follows the photographs across cities, from a plate in Kyoto to a street corner in Miami. [^r36] <!-- travel -->

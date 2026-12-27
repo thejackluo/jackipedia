@@ -18,3 +18,6 @@
 
 [[projects/efficore|Efficore]] coordinates electricity and storage, and [[projects/t-run|T Run]] compares paths through a transit schedule. [^energy][^t-run] <!-- physical -->
 [[projects/jackputer|Jackputer]] lets a reader inspect the design of a computer one circuit at a time. [^jackputer] <!-- hardware -->
+
+The earlier [[concepts/prod-so|Prod entry]] asks how the product that shipped differs from the design its makers first described. [^r11] <!-- prod -->
+The [[projects/github-projects|software catalog]] follows a design idea across projects, including the move from Delight’s coaching experiments into Weave. [^r56][^journey] <!-- code -->

@@ -20,3 +20,9 @@ Each article cites its evidence. The “In other articles” section links each 
 Restored the featured article and picture on the main page, plus captioned photographs, infoboxes and numbered contents in articles. The illustrated edition includes 13 original photographs in 17 places. Select a photograph to enlarge it.
 
 Twelve articles gained detail, including the Philmont itinerary, the opening of Vivarium and the changing manor in Blue Prince. Nine passages retain their earlier wording. The 77 English articles now contain 476 cited passages and 286 contextual links. Hidden drafts are retained for future editing.
+
+## [2026-12-27] update | Fifty-five articles return
+
+The English catalog has grown from 77 to 132 entries. All 73 previously unlisted English sources were reviewed individually. Twelve remain outside the edition for privacy and six await missing text. Their originals and the entire photo archive are preserved.
+
+The new entries include the Goodreads reviews, a separate reading list, the Philmont trek, two accounts of a vending machine and a series of photographs from Miami. The edition contains 911 sourced passages, 448 links back to specific passages, 36 excerpts in their earlier wording and 40 image placements. Seven translated summaries remain available.
