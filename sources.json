@@ -242,5 +242,373 @@
   "oldwiki": [
     "Jackipedia archive, Jackipedia (May 2026 revision)",
     null
+  ],
+  "brc": [
+    "Burning Man Project, Black Rock City plan",
+    "https://history.burningman.org/brc-history/event-archives/2026-event-archive/2026-black-rock-city-plan/"
+  ],
+  "principles": [
+    "Burning Man Project, The 10 Principles",
+    "https://burningman.org/about-us/10-principles/"
+  ],
+  "deso": [
+    "DeSo documentation, Decentralizing Social Media",
+    "https://docs.deso.org/focus/decentralizing-social-media"
+  ],
+  "mbti": [
+    "Myers & Briggs Foundation, The 16 MBTI types",
+    "https://www.myersbriggs.org/my-mbti-personality-type/the-16-mbti-personality-types/"
+  ],
+  "claw": [
+    "Peter Steinberger, Introducing OpenClaw",
+    "https://openclaw.ai/blog/introducing-openclaw/"
+  ],
+  "foundation": [
+    "Peter Steinberger, OpenClaw, OpenAI and the future",
+    "https://steipete.me/posts/2026/openclaw"
+  ],
+  "tools": [
+    "OpenClaw, Tools overview",
+    "https://docs.openclaw.ai/tools"
+  ],
+  "prod": [
+    "Prod, organization homepage",
+    "https://www.prod.so/"
+  ],
+  "yc": [
+    "Y Combinator, What happens at YC",
+    "https://www.ycombinator.com/about"
+  ],
+  "ycessay": [
+    "Jack Luo, 20 Ideas from Y Combinator",
+    "https://jack-luo.com/writing/20-ideas-from-ycombinator/"
+  ],
+  "zf": [
+    "Z Fellows, program overview",
+    "https://www.zfellows.com/"
+  ],
+  "cred": [
+    "Jack Luo, Credibility Debt",
+    "https://jack-luo.com/writing/credibility-debt/"
+  ],
+  "intern": [
+    "Internapalooza, event program and speakers",
+    "https://internapalooza.com/"
+  ],
+  "writing": [
+    "Jack Luo, Writing",
+    "https://jack-luo.com/writing/"
+  ],
+  "author": [
+    "Jack Luo, About",
+    "https://jack-luo.com/blogs/jack"
+  ],
+  "dreams": [
+    "Jack Luo, Vending Machine Dreams",
+    "https://jack-luo.com/writing/vending-machine-dreams/"
+  ],
+  "mediumdreams": [
+    "Jack Luo, Vending Machine Dreams, longer Medium edition",
+    "https://thejackluo8.medium.com/vending-machine-dreams-da10373b8ce6"
+  ],
+  "ibjjf": [
+    "International Brazilian Jiu-Jitsu Federation, Rules book and videos",
+    "https://ibjjf.com/books-videos"
+  ],
+  "bike": [
+    "Jack Luo, essay on spontaneity and the ride to Facebook",
+    "https://jack-luo.com/writing/fuck-structure-being-spontaneous/"
+  ],
+  "gpt": [
+    "OpenAI, Introducing ChatGPT, November 30, 2022",
+    "https://openai.com/index/chatgpt/"
+  ],
+  "frontier": [
+    "Frontier Airlines, Booking with GoWild",
+    "https://faq.flyfrontier.com/help/booking-with-gowild"
+  ],
+  "frontierpass": [
+    "Frontier Airlines, GoWild pass and booking conditions",
+    "https://www.flyfrontier.com/deals/gowild-pass/"
+  ],
+  "trekown": [
+    "Jack Luo, Philmont, A Journey of Hiking Through Mountains",
+    "https://jack-luo.com/writing/philmont-a-journey-of-hiking-through-mountains-2019/"
+  ],
+  "tree": [
+    "TreeHacks, Stanford, 2025 program",
+    "https://2025.treehacks.com/"
+  ],
+  "wien": [
+    "Vienna Tourist Board, Vienna’s Ringstrasse",
+    "https://www.wien.info/en/art-culture/architecture/ringstrasse-356762"
+  ],
+  "cafe": [
+    "Vienna Tourist Board, Typical Vienna",
+    "https://www.wien.info/en/recommendations/typical-vienna"
+  ],
+  "wework": [
+    "Jack Luo, WeWork, prologue",
+    "https://jack-luo.com/writing/wework-prologue/"
+  ],
+  "dan": [
+    "Divers Alert Network, Overhead cavern incident report",
+    "https://dan.org/safety-prevention/diver-safety/case-summaries/diving-in-an-overhead-cavern-with-half-empty-tanks/"
+  ],
+  "noodles": [
+    "UNESCO, Pyongyang Raengmyon custom",
+    "https://ich.unesco.org/en/RL/pyongyang-raengmyon-custom-01695"
+  ],
+  "kimchi": [
+    "UNESCO, Tradition of kimchi-making in the Democratic People’s Republic of Korea",
+    "https://ich.unesco.org/en/RL/tradition-of-kimchi-making-in-the-democratic-people-s-republic-of-korea-01063"
+  ],
+  "omegle": [
+    "Associated Press, Closure of Omegle, November 9, 2023",
+    "https://kvia.com/news/ap-national/2023/11/09/video-chat-service-omegle-shuts-down-following-years-of-user-abuse-claims/"
+  ],
+  "census": [
+    "Tuvalu Central Statistics Division, 2022 census report",
+    "https://stats.gov.tv/download/85/population-and-housing-census/1836/tuvalu_2022_census_report"
+  ],
+  "nasa": [
+    "NASA Earth Observatory, Funafuti Atoll",
+    "https://science.nasa.gov/earth/earth-observatory/funafuti-atoll-tuvalu-153047/"
+  ],
+  "falepili": [
+    "Australia and Tuvalu, Falepili Union treaty, article 2",
+    "https://www.dfat.gov.au/sites/default/files/australia-tuvalu-falepili-union-treaty.pdf"
+  ],
+  "tv": [
+    "IANA, .tv delegation record",
+    "https://www.iana.org/domains/root/db/tv"
+  ],
+  "cesown": [
+    "Jack Luo, CES 2026 NVIDIA Keynote",
+    "https://jack-luo.com/writing/ces-2026-nvidia-keynote/"
+  ],
+  "mitessay": [
+    "Jack Luo, How to get a MIT education, outside of MIT?",
+    "https://jack-luo.com/writing/mit-education-outside/"
+  ],
+  "r1": [
+    "Jackipedia, earlier edition of Goodreads and the read shelf (archival text)",
+    null
+  ],
+  "r2": [
+    "Jackipedia, earlier edition of Agent X and the AgentDex launch (archival text)",
+    null
+  ],
+  "r3": [
+    "Jackipedia, earlier edition of Burning Man and Black Rock City (archival text)",
+    null
+  ],
+  "r4": [
+    "Jackipedia, earlier edition of DeSo and the social graph (archival text)",
+    null
+  ],
+  "r5": [
+    "Jackipedia, earlier edition of ENTP and the Myers-Briggs framework (archival text)",
+    null
+  ],
+  "r6": [
+    "Jackipedia, earlier edition of Idea Vault (archival text)",
+    null
+  ],
+  "r7": [
+    "Jackipedia, earlier edition of Investor pitch mechanics (archival text)",
+    null
+  ],
+  "r8": [
+    "Jackipedia, earlier edition of Jotion (archival text)",
+    null
+  ],
+  "r9": [
+    "Jackipedia, earlier edition of OpenClaw in the news (archival text)",
+    null
+  ],
+  "r10": [
+    "Jackipedia, earlier edition of OpenClaw (archival text)",
+    null
+  ],
+  "r11": [
+    "Jackipedia, earlier edition of Prod (archival text)",
+    null
+  ],
+  "r12": [
+    "Jackipedia, earlier edition of Reading list (archival text)",
+    null
+  ],
+  "r13": [
+    "Jackipedia, earlier edition of Y Combinator (archival text)",
+    null
+  ],
+  "r14": [
+    "Jackipedia, earlier edition of Z Fellows (archival text)",
+    null
+  ],
+  "r15": [
+    "Jackipedia, earlier edition of Cloud Code Hierarchy and the portal city (archival text)",
+    null
+  ],
+  "r16": [
+    "Jackipedia, earlier edition of Great America (archival text)",
+    null
+  ],
+  "r17": [
+    "Jackipedia, earlier edition of Dream writing (archival text)",
+    null
+  ],
+  "r18": [
+    "Jackipedia, earlier edition of Japanese Stores and the Phantom Friends (archival text)",
+    null
+  ],
+  "r20": [
+    "Jackipedia, earlier edition of Roguelike Card Game (archival text)",
+    null
+  ],
+  "r21": [
+    "Jackipedia, earlier edition of Vending Machine (archival text)",
+    null
+  ],
+  "r22": [
+    "Jackipedia, earlier edition of Vending Machine Dreams (archival text)",
+    null
+  ],
+  "r23": [
+    "Jackipedia, earlier edition of Brazilian jiu-jitsu (archival text)",
+    null
+  ],
+  "r24": [
+    "Jackipedia, earlier edition of Movement and practice (archival text)",
+    null
+  ],
+  "r25": [
+    "Jackipedia, earlier edition of The 2021 running project (archival text)",
+    null
+  ],
+  "r27": [
+    "Jackipedia, earlier edition of ChatGPT and independent study (archival text)",
+    null
+  ],
+  "r28": [
+    "Jackipedia, earlier edition of China in photographs and writing (archival text)",
+    null
+  ],
+  "r29": [
+    "Jackipedia, earlier edition of Cupertino and the early bicycle projects (archival text)",
+    null
+  ],
+  "r30": [
+    "Jackipedia, earlier edition of Frontier GoWild (archival text)",
+    null
+  ],
+  "r31": [
+    "Jackipedia, earlier edition of Internapalooza (archival text)",
+    null
+  ],
+  "r32": [
+    "Jackipedia, earlier edition of Japan in December 2024 (archival text)",
+    null
+  ],
+  "r33": [
+    "Jackipedia, earlier edition of Miami (archival text)",
+    null
+  ],
+  "r34": [
+    "Jackipedia, earlier edition of The Philmont trek of 2019 (archival text)",
+    null
+  ],
+  "r35": [
+    "Jackipedia, earlier edition of The Facebook bike trip (archival text)",
+    null
+  ],
+  "r36": [
+    "Jackipedia, earlier edition of Travel photographs and field notes (archival text)",
+    null
+  ],
+  "r37": [
+    "Jackipedia, earlier edition of TreeHacks 2025 (archival text)",
+    null
+  ],
+  "r38": [
+    "Jackipedia, earlier edition of Vienna (archival text)",
+    null
+  ],
+  "r39": [
+    "Jackipedia, earlier edition of WeWork and the portable office (archival text)",
+    null
+  ],
+  "r40": [
+    "Jackipedia, earlier edition of Cave diving (archival text)",
+    null
+  ],
+  "r41": [
+    "Jackipedia, earlier edition of Food traditions of North Korea (archival text)",
+    null
+  ],
+  "r42": [
+    "Jackipedia, earlier edition of Omegle (archival text)",
+    null
+  ],
+  "r43": [
+    "Jackipedia, earlier edition of SoundCloud catalog (archival text)",
+    null
+  ],
+  "r44": [
+    "Jackipedia, earlier edition of Tuvalu (archival text)",
+    null
+  ],
+  "r45": [
+    "Jackipedia, earlier edition of A history of Wikipedia contributions (archival text)",
+    null
+  ],
+  "r48": [
+    "Jackipedia, earlier edition of People and project credits (archival text)",
+    null
+  ],
+  "r55": [
+    "Jackipedia, earlier edition of Organizing for CES (archival text)",
+    null
+  ],
+  "r56": [
+    "Jackipedia, earlier edition of Software projects on GitHub (archival text)",
+    null
+  ],
+  "r57": [
+    "Jackipedia, earlier edition of Mira and Efficore (archival text)",
+    null
+  ],
+  "r58": [
+    "Jackipedia, earlier edition of Annual Review 2024 (archival text)",
+    null
+  ],
+  "r60": [
+    "Jackipedia, earlier edition of Escapism and the design of a task (archival text)",
+    null
+  ],
+  "r64": [
+    "Jackipedia, earlier edition of MIT and Operation Frosh (archival text)",
+    null
+  ],
+  "r66": [
+    "Jackipedia, earlier edition of Nostalgia and the idea of a campus (archival text)",
+    null
+  ],
+  "r69": [
+    "Jackipedia, earlier edition of Society, Status and Authenticity (archival text)",
+    null
+  ],
+  "r70": [
+    "Jackipedia, earlier edition of Reading Steins;Gate (archival text)",
+    null
+  ],
+  "r71": [
+    "Jackipedia, earlier edition of A reflection after TreeHacks (archival text)",
+    null
+  ],
+  "r72": [
+    "Jackipedia, earlier edition of Walk in the Park (archival text)",
+    null
   ]
 }

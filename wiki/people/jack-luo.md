@@ -22,3 +22,5 @@ In 2026 Luo started [[projects/agent-school|Agent School]] with an experiment in
 
 Luo’s [[interests/city-skylines|city photographs]] have provided material for both his fiction and the presentation of his [[music/soundcloud|piano recordings]]. [^journey] <!-- art -->
 A photograph of the Queensboro Bridge gave Luo a setting for [[writings/vivarium|Vivarium]], while a nighttime view of Chicago became a record sleeve. [^journey] <!-- bridge -->
+
+The [[people/index|project credits]] distinguish Luo’s role in organizing a house for builders from his work as a teacher and software developer. [^journey] <!-- roles -->

@@ -36,7 +36,8 @@ def audit():
     photos = re.findall(r"/assets/photos/[\w./-]+", "\n".join(originals.values()))
     for key in public:
         name = "wiki/" + key + ".md"
-        for line in (ROOT / name).read_text().splitlines():
+        source = ROOT / "reviewed" / (key + ".md")
+        for line in (source if source.is_file() else ROOT / name).read_text().splitlines():
             if line.startswith("> ") and line[2:].split(" [^")[0] not in originals.get(name, ""):
                 raise SystemExit("Check excerpt against original in " + name)
     print(len(old_pages), "archived pages,", len(photos), "placements,", len(set(photos)), "photo paths")
@@ -52,7 +53,11 @@ def audit():
 
 def queue():
     _, public, _, parked = inventory()
+    decisions = {r["key"]: r for r in json.loads((ROOT / "review-73.json").read_text())}
     for key in sorted(parked):
+        if key in decisions:
+            print(key, decisions[key]["decision"], decisions[key]["note"])
+            continue
         if key.endswith((".zh", ".ja")):
             task = "Compare with the current article and review the translation."
         elif key.startswith(("dreams/", "people/", "fitness/")):
@@ -64,7 +69,8 @@ def queue():
         print(f"{key}    {task}")
     print("Current articles with short bodies to expand")
     for key in sorted(public):
-        page = (ROOT / "wiki" / (key + ".md")).read_text()
+        path = ROOT / "reviewed" / (key + ".md")
+        page = (path if path.is_file() else ROOT / "wiki" / (key + ".md")).read_text()
         if page.count("<!-- ") < 5:
             print(key, "   Add one concrete example and an incoming sentence from a related article.")
 

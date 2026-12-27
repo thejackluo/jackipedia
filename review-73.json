@@ -1,0 +1,513 @@
+[
+  {
+    "id": 1,
+    "key": "books/goodreads",
+    "decision": "restore",
+    "note": "Keep the individual reviews and distinguish the read shelf from the unfinished reading list. Check conflicting ratings against the original reviews.",
+    "original_sha256": "fb810fd69072153d51c9d785f258b07e888f5f384ad66de16362afa52fd4175c"
+  },
+  {
+    "id": 2,
+    "key": "concepts/agent-x-launch",
+    "decision": "restore",
+    "note": "Separate the March and April release plans from the AgentDex product record. Add a dated release artifact if one surfaces.",
+    "original_sha256": "84292bcb3178de84af952ee1adfb63e50dd96b44a20182457372bf26b4c8efe7"
+  },
+  {
+    "id": 3,
+    "key": "concepts/burning-man",
+    "decision": "restore",
+    "note": "Explain the street clock and gifting through public sources. Leave attendance unclaimed.",
+    "original_sha256": "9c82f0220bcc74edd8b6de6887bf5496d4494a2c7233b3024337a0ab62259771"
+  },
+  {
+    "id": 4,
+    "key": "concepts/deso",
+    "decision": "restore",
+    "note": "Describe how the social graph works. Drop the growth figure with no denominator.",
+    "original_sha256": "ed6a3b071e3a79fbd4a728c2cd365794116573299c2ba08eecb3fd28ff444986"
+  },
+  {
+    "id": 5,
+    "key": "concepts/entp-mbti",
+    "decision": "restore",
+    "note": "Explain the preference pairs. Omit individual assessment results.",
+    "original_sha256": "91efd453c33aaa962c0fbbbf25278e609ab92350fe1fee384e4a2094ef091404"
+  },
+  {
+    "id": 6,
+    "key": "concepts/idea-vault",
+    "decision": "restore",
+    "note": "Describe how an idea becomes an experiment. Keep unpublished proposals out of examples.",
+    "original_sha256": "983465eb005727f776231f6e57128ef28854f184dc5495cd0e4e6fe89e382ae5"
+  },
+  {
+    "id": 7,
+    "key": "concepts/investor-pitch-mechanics",
+    "decision": "restore",
+    "note": "Illustrate the mechanics of a pitch without identifying private fundraising conversations.",
+    "original_sha256": "b97a610e177bf91c096add7f6d667170efb4319ddd80393d735f0e98527d3c48"
+  },
+  {
+    "id": 8,
+    "key": "concepts/jotion",
+    "decision": "restore",
+    "note": "Explain the fields and organization of the archive. Keep the records themselves out.",
+    "original_sha256": "01cf7952c33d10936662a6c0b6868e2c2a2736b852fb60bec80b01506f8788ef"
+  },
+  {
+    "id": 9,
+    "key": "concepts/openclaw-news",
+    "decision": "restore",
+    "note": "Trace the name change and foundation announcement using dated sources. Keep personal profiles out.",
+    "original_sha256": "fcbb5a1d85f2359d1417aadfd694b10c4c9e922c84f7ac587b96a8c055aed2bd"
+  },
+  {
+    "id": 10,
+    "key": "concepts/openclaw",
+    "decision": "restore",
+    "note": "Distinguish skills from tools. Leave out personal host configuration.",
+    "original_sha256": "060af6057a93cce26f00f773d83e6065494de9169f1f1c07af416a952fbc2b92"
+  },
+  {
+    "id": 11,
+    "key": "concepts/prod-so",
+    "decision": "restore",
+    "note": "Use the organization’s own description of its nonprofit work. Avoid an unsupported affiliation.",
+    "original_sha256": "dc045d1744810166a7939292731dd6696d5883a71df5dc5417cf70fede740fc2"
+  },
+  {
+    "id": 12,
+    "key": "concepts/reading-list",
+    "decision": "restore",
+    "note": "Retain the distinction between reading now and finishing a book. Cross-link the Goodreads shelf.",
+    "original_sha256": "65c7a0616410e629655beb616341a100313fb3999734db942a1a9594a97b3560"
+  },
+  {
+    "id": 13,
+    "key": "concepts/y-combinator",
+    "decision": "restore",
+    "note": "Correct the program description using YC’s public documentation. Remove inferred alumni status and unofficial rankings.",
+    "original_sha256": "da8503370df5643c50b96f183159e22b56d4f44500b2bdc7a2439d9f52fdc8c9"
+  },
+  {
+    "id": 14,
+    "key": "concepts/z-fellows",
+    "decision": "restore",
+    "note": "Use the program description for mentorship. Omit unverified equity terms.",
+    "original_sha256": "bd2424725919b55f06b84c2501010d7c5847412dedecb87617d2b6181779a4a5"
+  },
+  {
+    "id": 15,
+    "key": "dreams/cloud-code-hierarchy",
+    "decision": "restore",
+    "note": "Restore the portal city as a fictional setting. Avoid interpretations of the author’s personal life.",
+    "original_sha256": "d6fc420ddc6c934ace33ceeea478a7f73fe1246a89de142165ef3807c38fe33f"
+  },
+  {
+    "id": 16,
+    "key": "dreams/great-america",
+    "decision": "restore",
+    "note": "Keep the queue scene and its changing geography.",
+    "original_sha256": "0a6d1c6d4830a8e1e428457b1f8dbb42cbcaa53d8cf97b9d9d42c799a9f373f3"
+  },
+  {
+    "id": 17,
+    "key": "dreams/index",
+    "decision": "restore",
+    "note": "Lead with published dream essays and organize the scenes by recurring motif.",
+    "original_sha256": "4c3df4a1c7806f7c4aaaf1fb760f83c059da2649029e7e702ce9f42dbc673468"
+  },
+  {
+    "id": 18,
+    "key": "dreams/japanese-stores-phantom-friends",
+    "decision": "restore",
+    "note": "Preserve the sequence of shops. Keep the figures anonymous.",
+    "original_sha256": "f9d34b7037611a4d55512343566a29f9a0a1a68528faf879b50b1808aff34bc8"
+  },
+  {
+    "id": 19,
+    "key": "dreams/jolie-austin-cool-place",
+    "decision": "personal",
+    "note": "Keep the private exchange off the site. Revisit only with an independently publishable text.",
+    "original_sha256": "e086722e238d2b52252671003aa19c25277f565b064321a2c1ba8de8033f3756"
+  },
+  {
+    "id": 20,
+    "key": "dreams/roguelike-card-game",
+    "decision": "restore",
+    "note": "Retain the puzzle of learning a card game while playing it.",
+    "original_sha256": "26abb6a3931cb4281eeae038e1849d4f52d2133968b6a4e83a75d7cd426af1e5"
+  },
+  {
+    "id": 21,
+    "key": "dreams/vending-machine-2023",
+    "decision": "restore",
+    "note": "Identify the early vending machine motif without attaching later scenes to it.",
+    "original_sha256": "58ee415bcc73ec7e3b24b3b8f5c21cdec95a50c496a4e02cc067ce4916d6e3bd"
+  },
+  {
+    "id": 22,
+    "key": "dreams/vending-machine-dreams",
+    "decision": "restore",
+    "note": "Use the published essay to distinguish its three scenes from the earlier fragment.",
+    "original_sha256": "1f558bf643c73415a6603268cec2dd7b0f275a5a6247fcb91ec79748299ed72a"
+  },
+  {
+    "id": 23,
+    "key": "fitness/brazilian-jiu-jitsu",
+    "decision": "restore",
+    "note": "Explain positions and practice. A plan alone cannot establish attendance.",
+    "original_sha256": "3fa10ac65f967a0106bbed2bab717e07d338cf1d2121668b20eafffd395ecbdb"
+  },
+  {
+    "id": 24,
+    "key": "fitness/index",
+    "decision": "restore",
+    "note": "Rebuild the index around movement and practice. Exclude health records.",
+    "original_sha256": "9288c3ac67fdfeb0ac2e42a649eb59f9c2a58b57715d4c41a2c841d1fe51b5e3"
+  },
+  {
+    "id": 25,
+    "key": "fitness/running-project-2021",
+    "decision": "restore",
+    "note": "Keep the lap squares and distance calculation. Remove identifying routes and body measurements.",
+    "original_sha256": "5db1a064ff152c48c04ca3f56ae772c50476ce7046e09bccccc26728e6579a87"
+  },
+  {
+    "id": 26,
+    "key": "fitness/weight-loss-tracker",
+    "decision": "personal",
+    "note": "Keep longitudinal personal health records private. A separate public training essay could be reviewed independently.",
+    "original_sha256": "908074e124cbe843834715c5edb2248078a6a5bf4508d4a0a80eb870da595b9d"
+  },
+  {
+    "id": 27,
+    "key": "history/chatgpt-senior-year",
+    "decision": "restore",
+    "note": "Ground the study account in the documented ChatGPT release chronology. Remove the unsupported school-year claim.",
+    "original_sha256": "06709176d962b799c9ad6f909f09b48cce3c162825bdde83e270c1f31ddca08e"
+  },
+  {
+    "id": 28,
+    "key": "history/china",
+    "decision": "restore",
+    "note": "Anchor the entry in the West Bund photograph and published writing. Exclude family background.",
+    "original_sha256": "429c693c905004efce338b6ae2895cfe9f037eac2eb22fda0843d6400567778c"
+  },
+  {
+    "id": 29,
+    "key": "history/cupertino-high-school",
+    "decision": "restore",
+    "note": "Use the public e-bike account. Keep school records out.",
+    "original_sha256": "03fad3fc2023e38869021dc38f741f962d28c695f553fe23baacb84f29eef35b"
+  },
+  {
+    "id": 30,
+    "key": "history/frontier-gowild",
+    "decision": "restore",
+    "note": "Explain the difference between confirming a booking and standby. Remove account information.",
+    "original_sha256": "81392572120e0f583e64efa7387b8d3bfc23f0b8f44d5cf71288b7cf6b7a9da0"
+  },
+  {
+    "id": 31,
+    "key": "history/internapalooza",
+    "decision": "restore",
+    "note": "Describe the organizers’ event format. Do not infer personal meetings from the program.",
+    "original_sha256": "354c57a875a5d84bcf093eda0b5b706b5780dfa66ccad42e1e5cfc7b0e28f507"
+  },
+  {
+    "id": 32,
+    "key": "history/japan-trip-2024",
+    "decision": "restore",
+    "note": "Use the December photographs of sweets and Dotonbori. Omit private travel logs.",
+    "original_sha256": "85e2652d3d16601d1772d86901abf4f8704019b5cfc0f2f83391278e5174b7fb"
+  },
+  {
+    "id": 33,
+    "key": "history/miami",
+    "decision": "restore",
+    "note": "Retain the street, table and shoreline views. Avoid precise locations inferred from images.",
+    "original_sha256": "93706b3c557b2536b84f9b840345dd515f3c8eb838421a6d93359f336d298b95"
+  },
+  {
+    "id": 34,
+    "key": "history/philmont-2019",
+    "decision": "restore",
+    "note": "Use the published distance and duration of the trek. Discard the unsupported longer estimate.",
+    "original_sha256": "9fa371c2ada4ffb1fd7cca46fc6b5f9f1eb7ea848801b276a9846fd1746cfb1d"
+  },
+  {
+    "id": 35,
+    "key": "history/salem-bike-trip",
+    "decision": "restore",
+    "note": "Use the published Facebook ride. The legacy path alone does not establish a journey to Salem.",
+    "original_sha256": "5598b76c279547ee738e33781a35ae943892498b9c156ed5c9c8da49195923b0"
+  },
+  {
+    "id": 36,
+    "key": "history/travel",
+    "decision": "restore",
+    "note": "Organize the photographs as field notes. Omit individual flight records.",
+    "original_sha256": "0b3d5e835b83f100963ff77c52da9a1f8334587a4147648c9792a3392a6b5168"
+  },
+  {
+    "id": 37,
+    "key": "history/treehacks-2025",
+    "decision": "restore",
+    "note": "Correct the weekend dates using the organizer’s calendar.",
+    "original_sha256": "a289ae79c7faae9defd1a2ee91af1be91e73088e33c9b0158db23a96af00b904"
+  },
+  {
+    "id": 38,
+    "key": "history/vienna-austria",
+    "decision": "restore",
+    "note": "Connect the choir account to public cultural sites. Drop the inferred flight itinerary.",
+    "original_sha256": "2c96fb9b0de74acab0a2b5ce2254812fc2b05537ee805937029988ae7443ac3a"
+  },
+  {
+    "id": 39,
+    "key": "history/wework-nomadic-period",
+    "decision": "restore",
+    "note": "Retain the account of working in different places. Avoid invented membership dates.",
+    "original_sha256": "c8151a16bb5b8a69835b5ab8f51213acb3dbfb0e2721b43edad5cdb90533c3a4"
+  },
+  {
+    "id": 40,
+    "key": "interests/cave-diving",
+    "decision": "restore",
+    "note": "Explain the overhead environment. Leave out disputed depths and instructional claims.",
+    "original_sha256": "3f37557c551e7d7ee0be012e8e718974a94f0023e7ae6c5527fe3daf2bcdd003"
+  },
+  {
+    "id": 41,
+    "key": "interests/north-korea-food",
+    "decision": "restore",
+    "note": "Ground both food traditions in UNESCO descriptions.",
+    "original_sha256": "a549c13df3488c21351b4c8584d4902ab4d50e83944e24cb2e1dc70de0931c41"
+  },
+  {
+    "id": 42,
+    "key": "interests/omegle",
+    "decision": "restore",
+    "note": "Describe anonymous pairing and why the service faced criticism.",
+    "original_sha256": "d9dee0f27cbac3de1e88d692335546aa870a6f51be02936554af0b7bace4bb29"
+  },
+  {
+    "id": 43,
+    "key": "interests/soundcloud",
+    "decision": "restore",
+    "note": "Restore the track catalog and give the recording article a separate purpose.",
+    "original_sha256": "834ea2a6f15bfbb9e09496d4b19d24c315679038cb8445fa7e1aba7d10dc4bf1"
+  },
+  {
+    "id": 44,
+    "key": "interests/tuvalu",
+    "decision": "restore",
+    "note": "Use the census and treaty texts. Distinguish population counts from legal commitments.",
+    "original_sha256": "98517a3d1ef632d8b5cec4ede0df9cec7136ebad7fbbcf59c66a303ae0e1fa9a"
+  },
+  {
+    "id": 45,
+    "key": "interests/wikipedia-contributions",
+    "decision": "restore",
+    "note": "Explain what a revision log shows. Avoid totals that cannot be reproduced.",
+    "original_sha256": "3fa13de2eed1fa4997e8d8f579b10a2365a638d9c685c64c64622af1cf2a460e"
+  },
+  {
+    "id": 46,
+    "key": "people/arman-mahjoor",
+    "decision": "personal",
+    "note": "Private relationship notes lack a public role to document. Reconsider with a public credit.",
+    "original_sha256": "660b782f03e3509ff583b8ba5384978c5bd651f9f5e574cb22df78cb18996421"
+  },
+  {
+    "id": 47,
+    "key": "people/hongyin",
+    "decision": "personal",
+    "note": "A single collaboration note gives insufficient grounds for a profile. Seek a published project credit.",
+    "original_sha256": "f3ad474ba41e6175809d13fa6ecdc8ed27a010437f41eccf6ebe0048ff76a3ac"
+  },
+  {
+    "id": 48,
+    "key": "people/index",
+    "decision": "restore",
+    "note": "Replace a directory of personal relationships with published project credits.",
+    "original_sha256": "327aa2771cf503428cddba0bba9be506db58a236035f71b83a6d2885d1e88473"
+  },
+  {
+    "id": 49,
+    "key": "people/james-preiss",
+    "decision": "personal",
+    "note": "Private advice is the only substantive material. Look for an authored public resource.",
+    "original_sha256": "25b724afbd056be694002852b03e974c2dccefcdf415d4fd50ad2b6c245cf2df"
+  },
+  {
+    "id": 50,
+    "key": "people/jeff",
+    "decision": "personal",
+    "note": "Social correspondence has no public article basis. Keep the exchange private.",
+    "original_sha256": "b0084a933fec53db9b11ec7c364af3018cb88e99e0157fa6d0db605443d8b6b3"
+  },
+  {
+    "id": 51,
+    "key": "people/karthik-jandhyala",
+    "decision": "personal",
+    "note": "Contact details and internal task metadata cannot support a profile. Require a public source.",
+    "original_sha256": "8e463f98f702a30d1a1604cdf7b3c7a2dee9271dd53cc9f38f8ad7fff74436c1"
+  },
+  {
+    "id": 52,
+    "key": "people/kevin-zhang",
+    "decision": "personal",
+    "note": "A role inferred from internal records remains unverified. Credit the project until independently documented.",
+    "original_sha256": "392c9120fba44776f21e0a85bdccabbef5c10710fcc33b81b52ae3b832efa5a1"
+  },
+  {
+    "id": 53,
+    "key": "people/kunal-gupta",
+    "decision": "personal",
+    "note": "Private guidance should stay private. Reconsider if the subject publishes a relevant account.",
+    "original_sha256": "c9b4e09b2ac8af579cb636afa97e2ee589ce0f8e7c425fb45ae2e11fd94d3fd9"
+  },
+  {
+    "id": 54,
+    "key": "people/meetings-index",
+    "decision": "personal",
+    "note": "A personal meeting index is unsuitable for publication. Seek public event material.",
+    "original_sha256": "4eef42406b976114152125eacc2477d63e56be926c2f3fe2f0ef9018a3f20087"
+  },
+  {
+    "id": 55,
+    "key": "projects/ces-2025",
+    "decision": "restore",
+    "note": "Distinguish the planning group for CES 2026 from the misleading year in the legacy path.",
+    "original_sha256": "8d37be027b5746b89a2c97e4c926f0acc14ec7c7a75f6569e79fe56ee1cf2439"
+  },
+  {
+    "id": 56,
+    "key": "projects/github-projects",
+    "decision": "restore",
+    "note": "Use dated software examples. Avoid presenting an old repository count as current.",
+    "original_sha256": "837a9db4aa804e43585b779346c498c598698978cb41e1bd1b5ded9f1c770400"
+  },
+  {
+    "id": 57,
+    "key": "projects/mira",
+    "decision": "restore",
+    "note": "Trace the Mira name through the documented domain. Avoid unsupported dates.",
+    "original_sha256": "52ea511bdaa08799d2f716a96ee3edc74cee21a971e4b368712244ec89eb8d98"
+  },
+  {
+    "id": 58,
+    "key": "writings/annual-review-2024",
+    "decision": "restore",
+    "note": "Keep the forty-question review format. Exclude the private answers and milestones.",
+    "original_sha256": "4a3a9969eb73ec548ee1531819afca911846f3a573c359247c789e0bfd9f8c53"
+  },
+  {
+    "id": 59,
+    "key": "writings/college-ocean-town",
+    "decision": "stub",
+    "note": "Only a title survives. Seek the original campus essay before writing a synopsis.",
+    "original_sha256": "9b5bdf040fc86d5be6db7b55a6cffb598902856462af5655f94ea78ecffb5076"
+  },
+  {
+    "id": 60,
+    "key": "writings/escapism-georgia-tech",
+    "decision": "restore",
+    "note": "Develop the comparison of task design and escapism without personal disclosures.",
+    "original_sha256": "24da7b963ab8d2679b24fc83df654dca0ae18895c53775d0d7c111ae38d4f74e"
+  },
+  {
+    "id": 61,
+    "key": "writings/fear-connection-perfectionism",
+    "decision": "stub",
+    "note": "The title supplies no evidence for a psychological interpretation. Locate the full text.",
+    "original_sha256": "a1a39b552959d8533df1c758c9dbe125326a433b1026ecf01d675f6cf9e04a89"
+  },
+  {
+    "id": 62,
+    "key": "writings/life-philosophy-worldview",
+    "decision": "stub",
+    "note": "The catalog date and neighboring titles cannot establish the argument. Recover the essay.",
+    "original_sha256": "724c9e56783eee420869d8d703a061c9f67f889c22f3b413ac0749f036d5e751"
+  },
+  {
+    "id": 63,
+    "key": "writings/loneliness-and-sacrifice",
+    "decision": "personal",
+    "note": "An unfinished personal journal entry needs a separate public version before consideration.",
+    "original_sha256": "54c961c9ca744532a433498c77a7e26fc8b0d47d1e04d69cd5ee920a0751c3d9"
+  },
+  {
+    "id": 64,
+    "key": "writings/mit-operation-frosh",
+    "decision": "restore",
+    "note": "Preserve the Operation Frosh passage. Distinguish a visit from enrollment.",
+    "original_sha256": "9fd05afe27fdb8318c9fb3e57550108da7a90f4ec13cd42002d6b642e4aaf5cf"
+  },
+  {
+    "id": 65,
+    "key": "writings/motivation-self-discipline-2021",
+    "decision": "stub",
+    "note": "A title alone cannot establish the author’s theory of motivation. Seek the draft.",
+    "original_sha256": "8795f7395b467d6fbc6f8e28db3622a646857145c41af9b6581670f1eaf39a4c"
+  },
+  {
+    "id": 66,
+    "key": "writings/nostalgia-burnout-georgia-tech",
+    "decision": "restore",
+    "note": "Compare campus descriptions through the writing. Omit health references.",
+    "original_sha256": "e3fecba3eb504a03fb14fe8acbe2b6424720e03054b36a9fb986b4f9f29fcb6c"
+  },
+  {
+    "id": 67,
+    "key": "writings/relationships-trust-growth",
+    "decision": "stub",
+    "note": "The original discussion of trust is missing. Obtain the text before attributing a view.",
+    "original_sha256": "45c5a5732811802d512958999fc7cfa53bd2b8d2195d828d67660d8022bcdc7b"
+  },
+  {
+    "id": 68,
+    "key": "writings/social-reflection-2022",
+    "decision": "personal",
+    "note": "The single line identifies a private individual. Revisit only with a public work.",
+    "original_sha256": "bce5ef6964fd52ae6a4f86099b29f26e81b84188223b6381bf3a5252c1516c59"
+  },
+  {
+    "id": 69,
+    "key": "writings/society-status-authenticity",
+    "decision": "restore",
+    "note": "Separate the catalog title from the argument in the published Credibility Debt essay.",
+    "original_sha256": "d4159964b9e70fabec5315737e4e21dfdf08691f1d047d4ca07d0c52cba773a5"
+  },
+  {
+    "id": 70,
+    "key": "writings/steins-gate",
+    "decision": "restore",
+    "note": "Distinguish a reader’s response from the encyclopedia entry about the story.",
+    "original_sha256": "baf05acb2b6a7c2ee960db8511e5b80f395993f963558c7f4bfb2b5349bca019"
+  },
+  {
+    "id": 71,
+    "key": "writings/treehacks-2025",
+    "decision": "restore",
+    "note": "Separate the reflection’s catalog date from the actual hackathon weekend.",
+    "original_sha256": "86e79989ed7796dffe12627350b8bd5b3d54190fc075c22f87ae5c3d1e01a827"
+  },
+  {
+    "id": 72,
+    "key": "writings/walk-in-the-park",
+    "decision": "restore",
+    "note": "Keep the author’s wording and distinguish the written piece from the framework article.",
+    "original_sha256": "82aa3d622250e3d304090ff5b8ca4c85268d4f0d1826248625b0f25b7f1a0eb4"
+  },
+  {
+    "id": 73,
+    "key": "writings/year-end-2021-2022",
+    "decision": "stub",
+    "note": "Only the opening survives. Recover the rest of the year-end essay before summary.",
+    "original_sha256": "30a812ac2984741090d5c7a67e6909008c9bb85d56cb51a5649f2906664f1337"
+  }
+]

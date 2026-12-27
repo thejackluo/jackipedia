@@ -150,5 +150,205 @@
       "height": 600,
       "sha256": "4866f7a27b302f6ad11615e713918bef4ec5e20cad9d41f04c954329cb862d40"
     }
+  ],
+  "books/goodreads": [
+    {
+      "file": "goodreads-hard-thing-zero-to-one.jpg",
+      "caption": "Two approaches to building a company, on the same shelf.",
+      "alt": "Reading entries for Ben Horowitz and Peter Thiel",
+      "width": 591,
+      "height": 1280,
+      "sha256": "76068b896f4a68c5831c606c19fe11f81a425dafdcb7b8fcb0783b4c7d7ee2f3"
+    },
+    {
+      "file": "goodreads-read-shelf-1.jpg",
+      "caption": "Poker, cognitive modeling and education.",
+      "alt": "First view of the read shelf with covers and star ratings",
+      "width": 591,
+      "height": 1280,
+      "sha256": "16529e079a5092f45f5c759a9e820db1e2e829a177915ca207271c163f745b6f"
+    },
+    {
+      "file": "goodreads-read-shelf-2.jpg",
+      "caption": "Frankenstein and Classroom of the Elite.",
+      "alt": "Books by Mary Shelley and Syougo Kinugasa on the same shelf",
+      "width": 591,
+      "height": 1280,
+      "sha256": "cbe281fcc4b39271fe161bfa125ba167344e8ae2eb512ea32c0bb6613ea6f8bd"
+    },
+    {
+      "file": "goodreads-essentialism-how-to-win.jpg",
+      "caption": "Essentialism and the review of Dale Carnegie.",
+      "alt": "Goodreads entries including Greg McKeown and Dale Carnegie",
+      "width": 591,
+      "height": 1280,
+      "sha256": "b4203e0631c2c2fff4ca5715b6f9a324b72c87e72c22e34754dc7bf184217fa5"
+    },
+    {
+      "file": "goodreads-life30-threebody-courage.jpg",
+      "caption": "Science fiction and the future of AI.",
+      "alt": "Life 3.0 and The Three-Body Problem with reader comments",
+      "width": 591,
+      "height": 1280,
+      "sha256": "cb8005e900f41d2606c670d2cb179daa5c8756b9213b4274cb03a5759a69c8b2"
+    }
+  ],
+  "concepts/reading-list": [
+    {
+      "file": "reading-library-1.jpg",
+      "caption": "Business and psychology in Apple Books.",
+      "alt": "A library grid including Billion Dollar Whale and Zero to One",
+      "width": 591,
+      "height": 1280,
+      "sha256": "02a0b838152a6f8b1eb685717a8bf4cbab6ad45b7c3e3bda629386ac0e6fe182"
+    },
+    {
+      "file": "reading-library-5.jpg",
+      "caption": "Two books by Nick Bostrom.",
+      "alt": "Deep Utopia and Superintelligence displayed side by side",
+      "width": 591,
+      "height": 1280,
+      "sha256": "2f29b4da634c1669a3159015556d122832c2deb476a5fdcf7eb5e6ef0af94be0"
+    },
+    {
+      "file": "reading-library-6.jpg",
+      "caption": "Learning systems and language.",
+      "alt": "An electronic bookshelf with AI and language titles",
+      "width": 591,
+      "height": 1280,
+      "sha256": "2c4385334fcef89c4a2a4e5729f74a7221132da8b439b41e1ec0569540e3bdfd"
+    },
+    {
+      "file": "reading-library-7.jpg",
+      "caption": "Systems, history and artificial intelligence.",
+      "alt": "Covers of System Design Interview, Homo Deus and Life 3.0",
+      "width": 591,
+      "height": 1280,
+      "sha256": "c246f3f031abec45ea98a774606f1af1b456211d887f7ddf1840cbe71ead134e"
+    }
+  ],
+  "history/japan-trip-2024": [
+    {
+      "file": "japan-sweets.jpg",
+      "caption": "A sweet cut open at a table in Kyoto.",
+      "alt": "A green filling visible above a paper plate and a colored chart",
+      "width": 960,
+      "height": 1280,
+      "sha256": "3ec9a4f8b23f87b9a51c9a9ef310706ebe049552b5750822ed4561d7c566e440"
+    }
+  ],
+  "history/miami": [
+    {
+      "file": "miami-brickell.jpg",
+      "caption": "Brickell at an intersection.",
+      "alt": "Blue glass towers, traffic lights and road markings under broken cloud",
+      "width": 960,
+      "height": 1280,
+      "sha256": "cb61c092a372bf6ca7a2bc0aec8363144bf0c22cd55e3dccb208141df2c3d79b"
+    },
+    {
+      "file": "miami-cafe-versailles.jpg",
+      "caption": "Coffee and toast at Café Versailles.",
+      "alt": "Two place settings across a table in Little Havana",
+      "width": 960,
+      "height": 1280,
+      "sha256": "5d7d91eeae5e8348d97803be24ef34cd5bf8a57d6ab297e235632bab313940f1"
+    },
+    {
+      "file": "miami-skoops-gelato.jpg",
+      "caption": "Gelato, with a cone on top.",
+      "alt": "An inverted cone set in a cup of gelato",
+      "width": 960,
+      "height": 1280,
+      "sha256": "ed28db7ee8926a67a8163b71259329b2aa5b5dd6eef6ce99f1d7c87b54e089a7"
+    },
+    {
+      "file": "miami-vulture-beach.jpg",
+      "caption": "The edge of the water.",
+      "alt": "A dark bird on a strip of beach with buildings across the water",
+      "width": 960,
+      "height": 1280,
+      "sha256": "5769596c474c28bd0ebd131f17834a0c85a4ad9499d9c0c35333e191d209ce4c"
+    },
+    {
+      "file": "miami-sculpture.jpg",
+      "caption": "A figure caught in motion.",
+      "alt": "A metallic figure on one leg in front of a colorful canvas",
+      "width": 853,
+      "height": 1280,
+      "sha256": "88dd1dbe588289abbf0294b22e8825f3454acac56d72d89349b5676d6f890812"
+    },
+    {
+      "file": "miami-chicken-dinner.jpg",
+      "caption": "A chicken dinner.",
+      "alt": "A plate of chicken and a glass on a wooden table",
+      "width": 960,
+      "height": 1280,
+      "sha256": "4f7e68f0a25bcd89df07d6ab8c9cfd370a3a44e37db49aa53a146ffa765ffba5"
+    },
+    {
+      "file": "miami-bbq-night.jpg",
+      "caption": "An evening meal.",
+      "alt": "Food containers in the foreground with a game on a distant screen",
+      "width": 960,
+      "height": 1280,
+      "sha256": "90459caccae9f6e95aa5e0bb1ac76ea7ff280805ba40de1731cf4e7187a6e145"
+    }
+  ],
+  "history/travel": [
+    {
+      "file": "santa-monica-beach.jpg",
+      "caption": "Beach and bike path, Santa Monica.",
+      "alt": "Sand and a paved path curving toward distant hills",
+      "width": 960,
+      "height": 1280,
+      "sha256": "8946cb5a4b65b7a3517d6823fe9fb83193738061626ed95eee196dea52e1053a"
+    },
+    {
+      "file": "lobster-plushie-airport.jpg",
+      "caption": "A toy lobster in transit.",
+      "alt": "A hand holding up a red plush lobster in an airport",
+      "width": 960,
+      "height": 1280,
+      "sha256": "f16bcc26a279d2927ce9679ff8c2db74e2b6536bd21dfbd7f63a01bca780de36"
+    },
+    {
+      "file": "japan-sweets-2.jpg",
+      "caption": "A detail from the Japan collection.",
+      "alt": "A cross section of a sweet in Kyoto",
+      "width": 960,
+      "height": 1280,
+      "sha256": "3ec9a4f8b23f87b9a51c9a9ef310706ebe049552b5750822ed4561d7c566e440"
+    }
+  ],
+  "history/wework-nomadic-period": [
+    {
+      "file": "noodles-microwave.jpg",
+      "caption": "An after-hours meal from the original photo series.",
+      "alt": "A plate of noodles in a microwave",
+      "width": 960,
+      "height": 1280,
+      "sha256": "8872b8582a1466dd6695712fa6fc45b4b8eea1aa986dc5f2bc781ae19611cb40"
+    }
+  ],
+  "history/china": [
+    {
+      "file": "commons/mccafe-mobile-china.jpg",
+      "caption": "A mobile McCafé in China, 2024.",
+      "alt": "A yellow coffee truck parked beside a line of trees",
+      "width": 1393,
+      "height": 1855,
+      "sha256": "1d4280e80db1abe13dafc48b849c87ca4bcd94e1fab09986963c7a4bbafb0b88"
+    }
+  ],
+  "projects/ces-2025": [
+    {
+      "file": "commons/humanoid-robot-boxing.png",
+      "caption": "A robot boxing exhibition in November 2025, photographed before the January show.",
+      "alt": "Two humanoid robots facing one another through a mesh fence",
+      "width": 1031,
+      "height": 1459,
+      "sha256": "720a5b4f97af57d296eac45d6a9186595b27e54cc3b359a34e577bc469818dab"
+    }
   ]
 }

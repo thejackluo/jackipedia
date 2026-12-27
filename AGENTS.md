@@ -1,3 +1,7 @@
+## Archive review · 2026-12-27
+
+Read [RESTORATION.md](RESTORATION.md) and the current section of [EDITORIAL.md](EDITORIAL.md) first. Use review-73.json to find an entry’s status. For these 73 paths keep the original wiki file intact. Edit its reviewed copy for the public edition. Keep old photos and preserve distinctive writing. Seek the six unfinished texts and add an original source, a concrete detail and a meaningful contextual link when available. Never infer missing prose from a title. Keep all private records out of public updates. Append a dated log entry and rerun tests.
+
 ## Preservation and illustration · 2026-12-27
 
 Keep the photos, original prose, translations and unfinished pages. Start with `python3 preservation.py --queue` and **pick a draft to improve**. Read the matching original before editing. Follow EDITORIAL.md for the review checklist. Never mass-replace a finished article with a summary. Make additive edits, retain the best language, and keep stub bodies out of public output until reviewed. A hidden draft still exists in a public Git repository. Keep personal notes in the private Second Brain.

@@ -16,3 +16,6 @@ The separate note on [[books/zero-to-one|Zero to One]] concerns the distinction 
 [[books/design-of-everyday-things|The Design of Everyday Things]] supplies a vocabulary for discussing the cues a person encounters when using a new object. [^design] <!-- use -->
 [[books/three-body-problem|The Three-Body Problem]] gives its characters a different kind of puzzle, the task of inferring a world’s rules from a sequence of observations. [^three] <!-- sf -->
 [[books/essentialism|Essentialism]] asks which activities deserve a share of a limited amount of attention. [^essential] <!-- focus -->
+
+The [[books/goodreads|Goodreads shelf]] records short reactions to individual books, including a comparison of all three volumes of Liu Cixin’s trilogy. [^r1] <!-- goodreads -->
+The broader [[concepts/reading-list|reading list]] also includes unfinished work and books set aside for later. [^r12] <!-- catalog -->

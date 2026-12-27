@@ -11,3 +11,5 @@ At a Georgia Tech event in October 2026 his team built [[projects/asymmetry|Asym
 ## Student communities
 
 Luo helped develop the idea for a Georgia Tech hacker house after co-organizing [[history/qhouse-2023|Q House]] in San Francisco. [^journey] <!-- houses -->
+
+The [[writings/nostalgia-burnout-georgia-tech|February campus reflection]] considers how the time spent in a place can shape a student’s impression of the people there. [^r66] <!-- reflection -->

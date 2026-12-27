@@ -7,3 +7,5 @@ In December 2025 the account records a series of revisions to the article on the
 
 Luo’s contribution to [[interests/wikimedia-commons|Wikimedia Commons]] documents Georgia Tech’s Technology Square through an image and its metadata. [^commons][^commonslist] <!-- media -->
 Luo cites the experience of browsing from article to article on Wikipedia as the reason he began [[projects/jackipedia|Jackipedia]]. [^journey] <!-- project -->
+
+The [[interests/wikipedia-contributions|contribution history]] follows a series of expansions to a university engineering article in 2024 and later revisions to shorter entries. [^r45] <!-- chronology -->

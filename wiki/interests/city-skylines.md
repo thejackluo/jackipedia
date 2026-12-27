@@ -21,3 +21,5 @@ In Atlanta, the illuminated pyramid of a building served as a landmark for findi
 
 The pedestrian corridor of the Queensboro Bridge supplied a visual idea for the opening of [[writings/vivarium|Vivarium]]. [^journey] <!-- bridge -->
 The image also offers a way to understand the premise of [[writings/limbinal|Liminal]], where the setting remains recognizable after its inhabitants disappear. [^journey] <!-- absence -->
+
+The [[history/china|China collection]] includes a view from beneath the canopy on Shanghai’s West Bund, with the camera turned upward. [^journey] <!-- west -->

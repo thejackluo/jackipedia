@@ -13,3 +13,5 @@ The distinction matters when a request is interrupted because a missing response
 
 In [[projects/asymmetry|Asymmetry]], the agent holding a record checks both the requester’s access level and the scope of the question before releasing information. [^asymmetry] <!-- scope -->
 A request for housing, for example, can be answered with a matching listing while unrelated details stay with their owner. [^asymmetry] <!-- example -->
+
+[[concepts/openclaw|OpenClaw]] distinguishes instructions that explain a task from the tools that enable an assistant to perform it. [^tools][^claw] <!-- tools -->

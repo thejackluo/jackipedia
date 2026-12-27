@@ -12,24 +12,29 @@ from illustrations import figure, reviewed, sidebar
 
 ROOT = Path(__file__).resolve().parent
 OUT = Path(os.environ.get("JACKIPEDIA_OUT", "/var/www/jackipedia")).resolve()
-if OUT in (ROOT, Path("/")) or OUT in ROOT.parents or any(d == OUT or d in OUT.parents for d in (ROOT / "wiki", ROOT / "assets", ROOT / "raw", ROOT / ".git")):
+if OUT in (ROOT, Path("/")) or OUT in ROOT.parents or any(d == OUT or d in OUT.parents for d in (ROOT / "wiki", ROOT / "reviewed", ROOT / "assets", ROOT / "raw", ROOT / ".git")):
     raise ValueError("Use a separate output directory")
 TEMPLATE = (ROOT / "template.html").read_text()
 SOURCES = json.loads((ROOT / "sources.json").read_text())
 SLUG = r"[a-z0-9-]+/[a-z0-9-]+"
 LINK = re.compile(r"\[\[(" + SLUG + r")\|([^\[\]]+)\]\]")
-POINT = re.compile(r"(.+?[.?!][\"”]?) ((?:\[\^[a-z0-9-]+\])+?) <!-- ([a-z0-9-]+) -->")
+POINT = re.compile(r"(> .+?|.+?[.?!][\"”]?) ((?:\[\^[a-z0-9-]+\])+?) <!-- ([a-z0-9-]+) -->")
 CATALOG = {}
 ARTICLES = {}
 INCOMING = defaultdict(list)
-REDIRECTS = {
-    "projects/ces-2025": "history/ces", "interests/wikipedia-contributions": "concepts/wikipedia-editing",
-    "people/index": "people/jack-luo", "projects/github-projects": "projects/index", "projects/mira": "projects/efficore",
-    "interests/soundcloud": "music/soundcloud", "concepts/reading-list": "books/index", "books/goodreads": "books/index",
-    "history/philmont-2019": "writings/philmont-2019", "writings/walk-in-the-park": "philosophy/walk-in-the-park-framework",
-    "history/treehacks-2025": "concepts/hackathon-circuit", "writings/treehacks-2025": "concepts/hackathon-circuit",
-    "writings/steins-gate": "interests/steins-gate", "history/travel": "history/index", "concepts/agent-x-launch": "projects/agentdex",
-}
+# Old sources remain unmodified. Never fall back to unreviewed Markdown.
+REVIEW = json.loads((ROOT / "review-73.json").read_text())
+RESTORED = {row["key"] for row in REVIEW if row["decision"] == "restore"}
+HELD = {row["key"] for row in REVIEW if row["decision"] in {"personal", "stub"}}
+ARCHIVE = {k for k in (ROOT / "retired.txt").read_text().splitlines()
+           if re.fullmatch(SLUG, k) and (ROOT / "wiki" / (k + ".md")).is_file()}
+if (len(REVIEW) != 73 or len(RESTORED) + len(HELD) != len(REVIEW)
+        or RESTORED & HELD or RESTORED | HELD != ARCHIVE):
+    raise ValueError("Incomplete or invalid archive review")
+
+
+def source_path(key):
+    return ROOT / ("reviewed" if key in RESTORED else "wiki") / (key + ".md")
 
 
 def url(key):
@@ -60,8 +65,10 @@ def load():
         if not m or m[1] in CATALOG:
             raise ValueError("Invalid or duplicate index entry: " + line)
         CATALOG[m[1]] = m[2]
+    if HELD.intersection(CATALOG) or RESTORED - CATALOG.keys():
+        raise ValueError("Public catalog does not match review decisions")
     for key, title in CATALOG.items():
-        path = ROOT / "wiki" / (key + ".md")
+        path = source_path(key)
         if path.resolve() != path:
             raise ValueError("Publication through symlinks is disabled")
         lines = path.read_text().splitlines()
@@ -100,7 +107,7 @@ def load():
 
 
 def recent(key):
-    r = subprocess.run(["git", "log", "-n", "10", "--format=%h %as", "--", "wiki/" + key + ".md"],
+    r = subprocess.run(["git", "log", "-n", "10", "--format=%h %as", "--", str(source_path(key).relative_to(ROOT)), "wiki/" + key + ".md"],
                        text=True, cwd=ROOT, check=False, capture_output=True)
     return [s.split() for s in r.stdout.splitlines() if re.fullmatch(r"[0-9a-f]+ \d{4}-\d\d-\d\d", s)]
 
@@ -135,7 +142,24 @@ def article(key, revisions, photos):
             flush()
             text = text[2:]
             cite = "".join(f'<a href="#ref-{n}" aria-label="Reference {n}">[{n}]</a>' for n in nums)
-            credit = "Opening line of Vivarium, by Jack Luo" if key == "writings/vivarium" and pid == "first-line" else "From the earlier Jackipedia entry"
+            credit = {
+                ("writings/steins-gate", "company"): "Operation Frosh, as quoted in the Steins;Gate entry",
+                ("writings/nostalgia-burnout-georgia-tech", "question"): "Excerpt from the February 2025 conversation",
+                ("history/philmont-2019", "assessment"): "Opening of the Philmont account as quoted in Jackipedia",
+                ("fitness/running-project-2021", "laps-note"): "Jack Luo, running notes, 2021",
+                ("dreams/vending-machine-2023", "order"): "Vending Machine, 2023",
+                ("dreams/roguelike-card-game", "descent"): "Roguelike Card Game",
+                ("dreams/japanese-stores-phantom-friends", "presence"): "Japanese Stores and the Phantom Friends",
+                ("dreams/great-america", "fragment"): "Great America, closing words",
+                ("dreams/cloud-code-hierarchy", "sessions"): "Cloud Code Hierarchy, opening note",
+                ("books/goodreads", "carnegie"): "Jack Luo, review of How to Win Friends and Influence People",
+                ("writings/vivarium", "first-line"): "Opening line of Vivarium, by Jack Luo",
+                ("books/goodreads", "voice"): "Jack Luo, review of The Hard Thing About Hard Things",
+                ("writings/mit-operation-frosh", "voice"): "Jack Luo, Operation Frosh",
+                ("writings/walk-in-the-park", "quote"): "Jack Luo, Walk in the Park",
+                ("interests/wikipedia-contributions", "quote"): "Jack Luo, description of his Wikipedia editing",
+                ("dreams/vending-machine-dreams", "method"): "Jack Luo, Vending Machine Dreams",
+            }.get((key, pid), "From the earlier Jackipedia entry")
             body.append(f'<blockquote class="original"><span id="p-{pid}" class="point">{safe_inline(text, key)}<sup>{cite}</sup></span><cite>{credit}</cite></blockquote>')
             sentences.append(plain(text))
             continue
@@ -237,6 +261,12 @@ def main():
 <section><h3>What makes a street look empty?</h3><p>Compare the opening of {link('writings/limbinal')} with the Queensboro Bridge in {link('writings/vivarium')}. Follow the {link('interests/city-skylines','photographs')} into the music collection.</p></section>
 <section><h3>Can you beat the train on foot?</h3><p>In {link('projects/t-run')}, a short run can change a day’s route through {link('history/boston')}. A timetable and a map give different answers to the same question.</p></section>
 </div>
+<h2>From the archive</h2>
+<div class="routes">
+<section><h3>Across a city</h3><p>Start with the {link('history/miami','Miami photographs')}, then take the {link('history/salem-bike-trip','bike ride to Facebook')} or follow a choir to {link('history/vienna-austria','Vienna')}.</p></section>
+<section><h3>Scenes that come back</h3><p>A {link('dreams/vending-machine-2023','machine dispenses tags')}. Two years later, {link('dreams/vending-machine-dreams','the same kind of machine')} offers fireworks instead of food.</p></section>
+<section><h3>From the bookshelf</h3><p>Compare {link('books/goodreads','short reviews')} with the {link('concepts/reading-list','wider reading list')}, including the books still open at the time.</p></section>
+</div>
 <h2 id="directory">All articles</h2><div class="directory">{directory}</div>"""
     files["/index.html"] = shell("Main page", home, nav, tab)
     history = "".join(f'<li>{date} · {link(k)} · <code>{sha}</code></li>' for date, sha, k in sorted(changes, reverse=True)[:200])
@@ -246,15 +276,14 @@ def main():
     files["/search.html"] = (ROOT / "search.html").read_text()
     files["/search-index.json"] = json.dumps(search, ensure_ascii=False)
     files["/random-articles.js"] = "var JACKIPEDIA_ARTICLES = " + json.dumps([a["url"] for a in search]) + ";\n"
-    for old, new in REDIRECTS.items():
-        if new not in CATALOG:
-            raise ValueError(new)
-        files.setdefault(url(old), f'<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url={url(new)}"><title>Moved</title>{link(new)}')
     # Replace only known output from previous editions. No recursive deletion of the web root.
     for old in (ROOT/"retired.txt").read_text().splitlines():
         if not re.fullmatch(SLUG + r"(?:\.(zh|ja))?", old):
             raise ValueError("Unexpected legacy path")
         files.setdefault(url(old), '<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>Jackipedia</title><p>This entry is outside the current edition. <a href="/index.html">Browse Jackipedia</a></p>')
+    for k in HELD:
+        if 'name="robots" content="noindex"' not in files.get(url(k), ""):
+            raise ValueError("Missing placeholder for held article")
     for route, doc in files.items():
         if re.search(r"\b(?:\d{1,3}\.){3}\d{1,3}\b|[\w.+-]+@[\w.-]+\.\w+|/raw/|notion\.so|\[\[", doc, re.IGNORECASE):
             raise ValueError("Publication check failed: " + route)

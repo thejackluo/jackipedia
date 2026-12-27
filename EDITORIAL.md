@@ -1,5 +1,14 @@
 # Editing Jackipedia
 
+## 2026-12-27 | Restored edition
+
+Start with [the complete review](RESTORATION.md). The following instructions supersede earlier counts, redirects and path conventions. Leave the older sections as revision history.
+
+- For the 73 archived English paths, use `reviewed/section/slug.md` for public text. The original `wiki/` files remain intact, including their tables and photo references. The other 77 active pages still use `wiki/`. Search, contextual backlinks and random selection all come from index.md. Retired routes are a historical inventory, so a restored URL stays in retired.txt.
+- To promote one of the six unfinished entries, obtain the missing public text, verify the evidence and write a separate reviewed file. Update the decision and rationale in review-73.json, keep its original digest, add the exact title to index.md and create a relevant incoming link. Check the prior wording and pictures. A privacy hold requires an independently public basis and a new privacy review. Do not add personal names or excerpts to the public log.
+- Cite each point. Keep a complete thought together when a short follow-up depends on the first sentence. A line beginning with `> ` may preserve a fragment exactly, even where the notebook supplied no final punctuation. Verify it against the source and credit it accurately. A previous editor’s words are not automatically Jack’s words. Use descriptive alt text for every reviewed image.
+- Build only to a clean directory. Run the tests and checks in RESTORATION.md. Record new totals and the source revision separately from deployment status.
+
 ## 2026-12-27 | Illustrated edition and preservation
 
 The source before this pass is `420d395bf5d6554f367d5fcdc63e71e7c2dd23f7`. The intact pre-rewrite edition is pinned in preservation.py at `fa98f84c43f6a3a3fbab5e928d409234453bb7da`. It contains 144 article files, with 131 image references to 111 distinct paths. Some image paths were already broken. Do not infer the number of valid photographs from the path count.
