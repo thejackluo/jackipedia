@@ -1,43 +1,20 @@
 # Projects
-**Last updated:** 2026-04-06
 
-This section covers Jack's major projects - startups, events, and initiatives - documented from Notion, meeting records, and public sources.
+[[people/jack-luo|Jack Luo]]’s projects range from teaching and energy management to software that helps people recover earlier work. [^journey] <!-- intro -->
+[[projects/agent-school|Agent School]] studies how teams delegate work, while [[projects/juno|Juno]] studies how a browser agent can repeat a task reliably. [^school][^remember] <!-- agents -->
 
-## Active
+## Finding information
 
-| Project | Status | Description |
-|---------|--------|-------------|
-| [[projects/agentdex]] | Launched Apr 1, 2026 | AI-powered personal CRM / relationship intelligence |
-| [[projects/agent-school]] | Active | MIT E38-379, AI agent infrastructure |
-| [[projects/jackipedia]] | Active | This wiki |
+[[projects/rolo|Rolo]] searches a contact history, and [[projects/asymmetry|Asymmetry]] asks what information can be requested from a wider network. [^rolo][^asymmetry] <!-- crm -->
+[[projects/jackipedia|Jackipedia]] links published articles, while [[projects/arkos|ARKOS]] separates an assistant’s memory from its choice of model. [^wiki][^arkos] <!-- tools -->
+[[projects/vify-ai|Vify.ai]] examines the context of a message to explain why it looks suspicious. [^vify] <!-- risk -->
 
-## Past / Concluded
+## Designing for repeated use
 
-| Project | Period | Description |
-|---------|--------|-------------|
-| [[projects/mira]] | Jun–Sep 2024 | Energy-adjacent project, weekly syncs with [[people/kevin-zhang]] |
-| [[projects/ces-2025]] | Jan 6–10, 2025 | Group CES trip + registration guide, Las Vegas |
+[[projects/magk-excel|MAGK Excel]] turns recurring reports into workflows and [[projects/calendai|Calend.ai]] uses prior edits to prepare a calendar entry. [^magk][^calendai] <!-- analysis -->
+[[projects/weave|Weave]] records evidence of daily practice, and [[projects/quantum-labs|Quantum Labs]] organized AI education around student projects. [^weave][^journey] <!-- practice -->
 
-## Events Organized
+## Systems and models
 
-Jack has a pattern of transforming attendance into organization:
-
-| Event | Year | Role |
-|-------|------|------|
-| Q House | 2023 | Co-organized |
-| CES 2025 | 2025 | Organized group trip |
-| New York Hacker House | 2025 | Co-organized |
-| [[history/georgia-tech-era]] Hacker House | 2025 | Inspired/co-organized |
-
-## Hackathons Attended
-
-| Event | Date | Result |
-|-------|------|--------|
-| Berkeley AI Hackathon | June 2024 | Top 15 |
-| [[history/treehacks-2025]] (Stanford) | Feb 2025 | Attended |
-| CodeDay SF | - | 1st place |
-
-## Related
-- [[people/jack-luo]]
-- [[people/kevin-zhang]]
-- [[people/arman-mahjoor]]
+[[projects/efficore|Efficore]] coordinates electricity and storage, and [[projects/t-run|T Run]] compares paths through a transit schedule. [^energy][^t-run] <!-- physical -->
+[[projects/jackputer|Jackputer]] lets a reader inspect the design of a computer one circuit at a time. [^jackputer] <!-- hardware -->

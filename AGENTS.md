@@ -1,3 +1,7 @@
+## Public edition · 2026-12-27
+
+Read EDITORIAL.md before editing. The public publication rules and sentence format there supersede the old private ingestion and page examples below. This repository is public, including raw files and unlisted pages. Keep private inputs out of it. Edit the reviewed catalog, cite public evidence, run the edition tests and append a dated entry to log.md. Treat old examples only as historical context.
+
 # Jackipedia — Schema & Constitution
 
 ## What This Is

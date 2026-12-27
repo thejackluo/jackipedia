@@ -1,47 +1,14 @@
-# History
-**Category:** Meta
-**Last updated:** 2026-04-06
+# Selected chronology
 
-This section documents the eras, events, and places that have shaped Jack's life. Pages are sourced from Notion, the writing archive, public records, and memory.
+[[people/jack-luo|Luo]]’s public timeline records projects by the point at which he worked on them, which can differ from the date a finished work appeared. [^journey] <!-- intro -->
 
-## Eras
+## 2022 to 2024
 
-| Era | Period | Page |
-|-----|--------|------|
-| Cupertino | 2019–2022 | [[history/cupertino-high-school]] |
-| Georgia Tech | 2024–2025 | [[history/georgia-tech-era]] |
-| MIT Era | 2025–present | [[history/mit-era]] |
+The timeline places [[projects/calendai|Calend.ai]] in 2022 and [[history/qhouse-2023|Q House]] in 2023. [^journey] <!-- early -->
+In 2024 Luo worked on [[projects/vify-ai|Vify.ai]] and [[projects/arkos|ARKOS]] and reported the acquisition of [[projects/quantum-labs|Quantum Labs]] by Hatch Coding. [^journey] <!-- year -->
 
-## Key Events
+## 2025 to 2026
 
-| Event | Date | Page |
-|-------|------|------|
-| Japan trip | Dec 15–30, 2024 | [[history/japan-trip-2024]] |
-| UC application sprint | Nov 22–30, 2021 | (in [[history/cupertino-high-school]]) |
-| Car crash during running | July 24, 2021 | (in [[fitness/running-project-2021]]) |
-| CES Las Vegas | Jan 6–10, 2025 | [[projects/ces-2025]] |
-| [[history/treehacks-2025]] Stanford | Feb 16–18, 2025 | [[writings/treehacks-2025]] |
-| Berkeley AI Hackathon | June 2024 | (in [[people/jack-luo]]) |
-| AgentDex launch | April 1, 2026 | [[projects/agentdex]] |
-
-## Places
-
-Jack has lived in or spent significant time in:
-- **Cupertino, CA** - grew up here; the reference environment
-- **San Francisco, CA** - recurring trips during college, hacker houses
-- **Atlanta, GA** - Georgia Tech
-- **Boston, MA** - MIT SIPB, hacker house, 2025
-- **Las Vegas, NV** - CES 2025
-- **New York, NY** - NY Hacker House 2025
-- **Japan** - December 2024
-
-## The Arc
-
-High school in Cupertino → Georgia Tech → Boston/MIT connections → AgentDex launch → ongoing.
-
-The through-line is a person trying to find or build the right environment while building the internal capacity to not need it as desperately.
-
-## Related
-- [[people/jack-luo]]
-- [[writings/nostalgia-burnout-georgia-tech]]
-- [[writings/mit-operation-frosh]]
+The 2025 entries include [[projects/magk-excel|MAGK Excel]], [[projects/weave|Weave]] and the return to the manuscript that became [[writings/limbinal|Liminal]]. [^journey] <!-- work -->
+The first four months of 2026 include [[projects/agent-school|Agent School]], the idea for [[projects/rolo|Rolo]] and the creation of [[projects/jackipedia|Jackipedia]]. [^journey] <!-- spring -->
+Later entries describe [[projects/jackputer|Jackputer]], [[projects/asymmetry|Asymmetry]] and the [[projects/t-run|T Run]] route planner. [^journey] <!-- fall -->

@@ -192,11 +192,11 @@ a:visited { color: var(--link-visited); }
     <div class="nav-section">
       <div class="nav-heading">People</div>
       <a href="/wiki/people/jack-luo.html">Jack Luo</a>
-      <a href="/wiki/people/index.html">All people</a>
+      <a href="/index.html#directory">All articles</a>
     </div>
     <div class="nav-section">
       <div class="nav-heading">Categories</div>
-      <a href="/wiki/concepts/reading-list.html">Books</a>
+      <a href="/wiki/books/index.html">Books</a>
       <a href="/wiki/history/index.html">History</a>
       <a href="/wiki/philosophy/walk-in-the-park-framework.html">Philosophy</a>
       <a href="/wiki/projects/index.html">Projects</a>
@@ -258,6 +258,9 @@ function countOccurrences(str, term) {
   return count;
 }
 
+function escapeText(text) {
+  var el=document.createElement('div'); el.textContent=text; return el.innerHTML;
+}
 function highlight(text, terms) {
   // Find the best snippet — the region with highest density of term matches
   var full = (text || '');
@@ -270,6 +273,7 @@ function highlight(text, terms) {
   }
   var snippet = full.slice(best_pos, best_pos + 240);
   if (best_pos > 0) snippet = '…' + snippet;
+  snippet = escapeText(snippet);
   terms.forEach(function(t) {
     var re = new RegExp('(' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi');
     snippet = snippet.replace(re, '<mark>$1</mark>');
@@ -283,7 +287,7 @@ async function runSearch(query) {
   if (!query.trim()) { resultsEl.innerHTML = ''; countEl.textContent = ''; return; }
 
   var idx = await loadIndex();
-  var queryL = query.toLowerCase().trim();
+  var queryL = query.toLowerCase().trim().replace(/^#(?=.)/, '');
   var terms = queryL.split(/\s+/).filter(Boolean);
 
   var scored = [];
@@ -335,10 +339,10 @@ async function runSearch(query) {
 
   resultsEl.innerHTML = scored.slice(0, 30).map(function(s) {
     var item = s.item;
-    var snippet = highlight((item.summary && item.summary.length > 40) ? item.summary : item.body, terms);
+    var snippet = highlight(item.body, terms);
     return '<div class="result-item">' +
       '<div class="result-cat">' + (item.cat || '') + '</div>' +
-      '<h3><a href="' + item.url + '">' + item.title + '</a></h3>' +
+      '<h3><a href="' + item.url + '">' + escapeText(item.title) + '</a></h3>' +
       '<p class="result-summary">' + snippet + '</p>' +
       '</div>';
   }).join('');
