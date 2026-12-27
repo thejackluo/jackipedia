@@ -610,5 +610,25 @@
   "r72": [
     "Jackipedia, earlier edition of Walk in the Park (archival text)",
     null
+  ],
+  "edition-dec": [
+    "Jackipedia, review of the December 2026 edition",
+    "https://github.com/thejackluo/jackipedia/blob/7cb5d0373fd27d4c1085f6441423251b5538ff20/RESTORATION.md"
+  ],
+  "page-builder": [
+    "Jackipedia, article compiler and links between passages",
+    "https://github.com/thejackluo/jackipedia/blob/7cb5d0373fd27d4c1085f6441423251b5538ff20/build.sh"
+  ],
+  "shelf-dec": [
+    "Jackipedia, Goodreads and the read shelf, December 2026 edition",
+    "https://github.com/thejackluo/jackipedia/blob/7cb5d0373fd27d4c1085f6441423251b5538ff20/reviewed/books/goodreads.md"
+  ],
+  "reading-dec": [
+    "Jackipedia, Reading list, December 2026 edition",
+    "https://github.com/thejackluo/jackipedia/blob/7cb5d0373fd27d4c1085f6441423251b5538ff20/reviewed/concepts/reading-list.md"
+  ],
+  "juno-dec": [
+    "Jackipedia, Juno, December 2026 edition",
+    "https://github.com/thejackluo/jackipedia/blob/7cb5d0373fd27d4c1085f6441423251b5538ff20/wiki/projects/juno.md"
   ]
 }

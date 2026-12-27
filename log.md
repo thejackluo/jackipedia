@@ -26,3 +26,7 @@ Twelve articles gained detail, including the Philmont itinerary, the opening of 
 The English catalog has grown from 77 to 132 entries. All 73 previously unlisted English sources were reviewed individually. Twelve remain outside the edition for privacy and six await missing text. Their originals and the entire photo archive are preserved.
 
 The new entries include the Goodreads reviews, a separate reading list, the Philmont trek, two accounts of a vending machine and a series of photographs from Miami. The edition contains 911 sourced passages, 448 links back to specific passages, 36 excerpts in their earlier wording and 40 image placements. Seven translated summaries remain available.
+
+## [2026-12-27] update | How to read Jackipedia
+
+The Jackipedia entry now traces the first twenty writing pages, the December restoration and the link between a reading list and a finished book. Follow the Goodreads example to return to the sentence that mentions the shelf. The writing archive follows the vending machine from a 2023 fragment into the 2025 essay. The Wikipedia editing article explains what a revision history preserves when an edit is later undone.

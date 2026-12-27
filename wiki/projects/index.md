@@ -6,7 +6,8 @@
 ## Finding information
 
 [[projects/rolo|Rolo]] searches a contact history, and [[projects/asymmetry|Asymmetry]] asks what information can be requested from a wider network. [^rolo][^asymmetry] <!-- crm -->
-[[projects/jackipedia|Jackipedia]] links published articles, while [[projects/arkos|ARKOS]] separates an assistant’s memory from its choice of model. [^wiki][^arkos] <!-- tools -->
+In [[projects/jackipedia|Jackipedia]], a link from one article supplies a sentence of context for the article it points to. [^page-builder] <!-- tools -->
+[[projects/arkos|ARKOS]] separates an assistant’s memory from its choice of model. [^arkos] <!-- models -->
 [[projects/vify-ai|Vify.ai]] examines the context of a message to explain why it looks suspicious. [^vify] <!-- risk -->
 
 ## Designing for repeated use
