@@ -1,5 +1,9 @@
 # Editing Jackipedia
 
+## Production handoff · 2026-12-27
+
+The [restored edition](RESTORATION.md) was verified on the public domain. For a new release check the current host configuration before acting. As of this release the production resource uses a standalone Dockerfile in Coolify that clones this repository during image creation. A merge alone is insufficient. With deployment authorized, use **Deploy (without cache)** for the existing Jackipedia resource so a cached clone cannot serve an earlier edition. Watch for a completed rolling update. Check the real HTTPS domain, expected count, search, a restored article, backlinks, translation, images and a held route. Record the revision and checks here. Routine content releases do not require DNS edits. Keep operational identifiers and account details out of this public repository.
+
 ## 2026-12-27 | Restored edition
 
 Start with [the complete review](RESTORATION.md). The following instructions supersede earlier counts, redirects and path conventions. Leave the older sections as revision history.
