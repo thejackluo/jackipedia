@@ -1,5 +1,18 @@
 # Jackipedia archive review, 27 December 2026
 
+## Public release verified on 27 December 2026
+
+[Jackipedia](https://jackipedia.agentschool.io/) served the restored 132-entry edition over HTTPS following a successful production rollout. The source branch was `master` at [7cb5d037](https://github.com/thejackluo/jackipedia/commit/7cb5d0373fd27d4c1085f6441423251b5538ff20). The deployment started at 18:27:17 UTC and completed in 27 seconds. This record is a later documentation change. The release required no changes to DNS, domain settings, private services or the portfolio.
+
+| Live check | Result |
+| --- | --- |
+| Home | 132 articles and a loaded featured photograph |
+| [Search for Goodreads](https://jackipedia.agentschool.io/search.html?q=Goodreads) | Four results, with the restored shelf first |
+| [Reading list](https://jackipedia.agentschool.io/wiki/concepts/reading-list.html#p-distinction) | The backlink from Goodreads landed on the cited sentence |
+| [Miami](https://jackipedia.agentschool.io/wiki/history/miami.html) | All seven images loaded and the photograph viewer opened |
+| [The Three-Body Problem](https://jackipedia.agentschool.io/wiki/books/three-body-problem.zh.html) | Chinese summary with a return link to English |
+| Privacy | A held record returned only the exclusion notice and a link home |
+
 The starting point was [the illustrated edition](https://github.com/thejackluo/jackipedia/tree/a2180ac76919ab5dd3fe01ebc9248e8cc8dece96). This pass covers every English source outside that edition’s catalog. The [earlier snapshot](https://github.com/thejackluo/jackipedia/tree/fa98f84c43f6a3a3fbab5e928d409234453bb7da) contains 134 English paths and ten translation paths. The first editorial pass kept 61 of those English paths in the catalog and added 16. The 73 remaining paths are accounted for below.
 
 | Measure | Illustrated | Restored |
@@ -107,4 +120,4 @@ Numbers match [review-73.json](review-73.json), which also records a digest of e
 1. Run `python3 preservation.py` in a full checkout to compare the original paths, excerpts and assets. Use `python3 preservation.py --queue` for the remaining work. Read the old source first. Start with the six missing texts in rows 59, 61, 62, 65, 67 and 73. Do not invent the author’s position from a title.
 2. Run `python3 test_edition.py` and `JACKIPEDIA_OUT="$(mktemp -d)" python3 build.sh`. The six tests cover the source digests, noindex pages, publication boundaries, missing review files, image integrity, links, anchors, search, random selection and malformed content. A test replaces every one of the 73 old bodies with a marker and checks for leakage.
 3. The editorial workspace compared all 144 original Markdown files in a history mirror, checked selected assets against their repository objects and tested a clean local build. Chromium checks covered widths of 320, 390, 768 and 1280 pixels, search, contents links and image enlargement. The standalone reader also passed offline search, gallery and backlink tests at 390 and 1280 pixels.
-4. Live deployment is unverified. Use a fresh staging directory, check the host’s revision and storage, then verify the public search index, a restored URL, a held URL, image loading and a translated page. The old repository, caches and previous deployments can still expose material absent from this build. Keep private inputs out of this public repository.
+4. For every subsequent release use a fresh staging directory, check the host’s revision and storage, then verify the public search index, a restored URL, a held URL, image loading and a translated page. The old repository, caches and previous deployments can still expose material absent from this build. Keep private inputs out of this public repository.
