@@ -36,3 +36,7 @@ The Jackipedia entry now traces the first twenty writing pages, the December res
 The New York article now pairs the Queensboro Bridge passage with the photograph that suggested a scene in Vivarium. The Chicago photograph used as a record sleeve appears alongside the piano recordings, and the Shanghai entry shows the canopy on the West Bund. Seven photographs from Luo’s portfolio appear in ten new placements.
 
 On a computer, hover over an article link or reach it with the keyboard to preview its opening. Escape closes the preview. On a phone, tap the link to open its article. Enlarge a photograph to move through the article’s other pictures with the arrow buttons.
+
+## [2026-12-27] update | Reading the original sources
+
+Twenty-one entries now include more detail about the books, software, classes and writing they describe. Seven book articles gained infoboxes. Four place the original Goodreads images beside the relevant text. The Courage to Be Disliked and Agents in the Long Game of AI retain the ratings from each account. The Boston entry restores the opening purpose of the piece, and the Liminal entry distinguishes the manga from Last Orders.

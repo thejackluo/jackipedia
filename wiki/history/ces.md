@@ -1,7 +1,12 @@
 # Consumer Electronics Show
 
 [[people/jack-luo|Jack Luo]] organized a group for the Consumer Electronics Show and wrote about NVIDIA’s presentation at the 2026 event. [^journey][^keynote] <!-- intro -->
-The earlier Jackipedia event page has 2025 in its filename, but its heading and description identify the January 2026 event in Las Vegas. [^keynote][^show] <!-- timing -->
+The group visited Las Vegas in January 2026. Luo’s account of the trip follows two parts of the event, getting attendees through registration and reporting on the technology on stage. [^r55][^cesown][^show] <!-- timing -->
+
+## The presentation in Las Vegas
+
+At the Fontainebleau, NVIDIA chief executive Jensen Huang introduced Rubin, a computing platform that combines six chips to train and run AI models. [^ces-stage] <!-- rubin -->
+Huang also presented Alpamayo, a family of models intended for developers of autonomous vehicles. The two announcements gave the audience a view of both the computer and an application for the models it could run. [^ces-stage] <!-- cars -->
 
 ## Coverage
 

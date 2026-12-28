@@ -20,3 +20,8 @@ A similar reversal occurs in [[writings/vivarium|Vivarium]], where removing the 
 
 Luo’s timeline records a return to the manuscript in November 2025 and identifies the shortened title with the manga. [^journey] <!-- return -->
 Luo’s second manga, [[writings/vivarium|Vivarium]], draws on the same idea of a familiar urban space emptied of its usual occupants. [^journey] <!-- next -->
+
+## Last Orders
+
+Luo publishes the original manga alongside Liminal: Last Orders, a revision of the first volume developed with ChatGPT. Readers can follow the illustrated prose online or download the book as an EPUB. [^liminal-live][^liminal-guide] <!-- editions -->
+The [[concepts/ai-interactive-storytelling|playable adaptation]] lets the reader investigate scenes and explore alternative outcomes. The original manga retains its own reader and page order. [^liminal-guide][^liminal-live] <!-- game -->

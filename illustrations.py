@@ -6,6 +6,20 @@ from html import escape
 from pathlib import Path
 
 BOXES = {
+    "books/agents-in-the-long-game": [("Authors", "Marjorie McShane, Sergei Nirenburg and Jesse English"),
+        ("Subject", "Cognitive modeling"), ("Collection", "books/index")],
+    "books/billion-dollar-whale": [("Authors", "Tom Wright and Bradley Hope"),
+        ("Subject", "1MDB"), ("Collection", "books/index")],
+    "books/life-30": [("Author", "Max Tegmark"),
+        ("Subject", "Artificial intelligence"), ("Collection", "books/index")],
+    "books/power-why-some-people": [("Author", "Jeffrey Pfeffer"),
+        ("Subject", "Organizational behavior"), ("Collection", "books/index")],
+    "books/the-courage-to-be-disliked": [("Authors", "Ichiro Kishimi and Fumitake Koga"),
+        ("Subject", "Adlerian psychology"), ("Collection", "books/index")],
+    "books/why-nations-fail": [("Authors", "Daron Acemoglu and James Robinson"),
+        ("Subject", "Political economy"), ("Collection", "books/index")],
+    "books/zero-to-one": [("Authors", "Peter Thiel with Blake Masters"),
+        ("Subject", "Entrepreneurship"), ("Collection", "books/index")],
     "people/jack-luo": [("Field", "Computer science"), ("Education", "history/georgia-tech-era"),
                         ("Software", "projects/agent-school"), ("Writing", "concepts/writing-archive")],
     "projects/jackipedia": [("First edition", "April 2026"), ("Format", "Online encyclopedia"),

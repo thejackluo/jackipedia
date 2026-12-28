@@ -25,3 +25,5 @@ Counting rows on the shelf would give the same weight to that entire run of nove
 
 The separate [[concepts/reading-list|reading list]] includes unfinished books, so a title’s presence there cannot establish a completion date. [^r1][^r12] <!-- list -->
 The two lists disagree about the rating of [[books/agents-in-the-long-game|Agents in the Long Game of AI]], with five stars in the Goodreads table and a four-star note in the other catalog. [^r1][^r12] <!-- conflict -->
+
+The difference runs the other way for [[books/the-courage-to-be-disliked|The Courage to Be Disliked]]. Its shelf image shows four stars and the April book index gives it five. [^screen-life][^shelf] <!-- courage -->

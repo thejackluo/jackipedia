@@ -666,5 +666,89 @@
   "essay-record": [
     "Jackipedia, The Biggest Unsolved Question, earlier edition",
     null
+  ],
+  "pub-agents": [
+    "MIT Press, Agents in the Long Game of AI",
+    "https://mitpress.mit.edu/9780262549424/agents-in-the-long-game-of-ai/"
+  ],
+  "pub-life": [
+    "Penguin Random House, Life 3.0",
+    "https://www.penguinrandomhouse.com/books/530584/life-30-by-max-tegmark/9781101970317/"
+  ],
+  "pub-whale": [
+    "Hachette, Billion Dollar Whale",
+    "https://www.hachettebookgroup.com/titles/tom-wright/billion-dollar-whale/9780316436472/"
+  ],
+  "pub-courage": [
+    "Simon & Schuster, The Courage to Be Disliked",
+    "https://www.simonandschuster.com/books/The-Courage-to-Be-Disliked/Ichiro-Kishimi/9781501197277"
+  ],
+  "pub-power": [
+    "Jeffrey Pfeffer, Power",
+    "https://jeffreypfeffer.com/books/power-why-some-people-have-it-and-others-dont/"
+  ],
+  "pub-nations": [
+    "Penguin Random House, Why Nations Fail",
+    "https://www.penguinrandomhouse.com/books/205014/why-nations-fail-by-daron-acemoglu-and-james-a-robinson/"
+  ],
+  "pub-zero": [
+    "Penguin Random House, Zero to One",
+    "https://www.penguinrandomhouse.com/books/234730/zero-to-one-by-peter-thiel-with-blake-masters/"
+  ],
+  "pub-linear": [
+    "Linear, Cycles",
+    "https://linear.app/docs/use-cycles"
+  ],
+  "pub-granola": [
+    "Granola, AI-enhanced notes",
+    "https://docs.granola.ai/help-center/taking-notes/ai-enhanced-notes"
+  ],
+  "pub-blogs": [
+    "MIT Admissions, How did the blogs get started?",
+    "https://mitadmissions.org/help/faq/blogs/"
+  ],
+  "pub-figma": [
+    "Figma, Present to collaborators using spotlight",
+    "https://help.figma.com/hc/en-us/articles/360040322673-Present-to-collaborators-using-spotlight"
+  ],
+  "pub-donate": [
+    "80,000 Hours, A framework for comparing global problems",
+    "https://80000hours.org/articles/problem-framework/"
+  ],
+  "pub-bs": [
+    "Y Combinator, Buildspace",
+    "https://www.ycombinator.com/companies/buildspace"
+  ],
+  "film-complaint": [
+    "United States Department of Justice, civil forfeiture complaint concerning The Wolf of Wall Street",
+    "https://www.justice.gov/opa/file/877166/dl?inline=#page=64"
+  ],
+  "elite": [
+    "Spike Chunsoft, Steins;Gate Elite",
+    "https://www.spike-chunsoft.com/games/steinsgate-elite/"
+  ],
+  "liminal-live": [
+    "Jack Luo, Liminal",
+    "https://jack-luo.com/liminal/"
+  ],
+  "liminal-guide": [
+    "Jack Luo, Liminal editions and game guide",
+    "https://github.com/thejackluo/jack/blob/51e0386bf2a7cb69fb223a315ada60039e0580d0/website/LIMINAL.md"
+  ],
+  "ces-stage": [
+    "NVIDIA, CES 2026 presentation in Las Vegas",
+    "https://blogs.nvidia.com/blog/2026-ces-special-presentation/"
+  ],
+  "screen-shelf": [
+    "Goodreads, original read shelf screenshot (read shelf 1)",
+    "https://github.com/thejackluo/jackipedia/blob/df7c38ab0c498f6c5b6e031ca4aa73e4d552f165/assets/photos/goodreads-read-shelf-1.jpg"
+  ],
+  "screen-life": [
+    "Goodreads, original read shelf screenshot (life30 threebody courage)",
+    "https://github.com/thejackluo/jackipedia/blob/df7c38ab0c498f6c5b6e031ca4aa73e4d552f165/assets/photos/goodreads-life30-threebody-courage.jpg"
+  ],
+  "screen-zero": [
+    "Goodreads, original read shelf screenshot (hard thing zero to one)",
+    "https://github.com/thejackluo/jackipedia/blob/df7c38ab0c498f6c5b6e031ca4aa73e4d552f165/assets/photos/goodreads-hard-thing-zero-to-one.jpg"
   ]
 }

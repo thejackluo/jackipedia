@@ -434,5 +434,45 @@
       "height": 1600,
       "sha256": "33955bf9806c61df1b471ae61613f68dc105a18204c2b77d91af0d876eb0cf28"
     }
+  ],
+  "books/agents-in-the-long-game": [
+    {
+      "file": "goodreads-read-shelf-1.jpg",
+      "caption": "The Goodreads entry shows five stars for Agents in the Long Game of AI.",
+      "alt": "Five stars beside the entry for McShane and her coauthors",
+      "width": 591,
+      "height": 1280,
+      "sha256": "16529e079a5092f45f5c759a9e820db1e2e829a177915ca207271c163f745b6f"
+    }
+  ],
+  "books/the-courage-to-be-disliked": [
+    {
+      "file": "goodreads-life30-threebody-courage.jpg",
+      "caption": "The book appears below The Three-Body Problem on the read shelf.",
+      "alt": "Four stars and a review of The Courage to Be Disliked",
+      "width": 591,
+      "height": 1280,
+      "sha256": "cb8005e900f41d2606c670d2cb179daa5c8756b9213b4274cb03a5759a69c8b2"
+    }
+  ],
+  "books/life-30": [
+    {
+      "file": "goodreads-life30-threebody-courage.jpg",
+      "caption": "Luo’s review of Life 3.0 appears above his entry for Liu Cixin’s novel.",
+      "alt": "Four stars beside Life 3.0 on the read shelf",
+      "width": 591,
+      "height": 1280,
+      "sha256": "cb8005e900f41d2606c670d2cb179daa5c8756b9213b4274cb03a5759a69c8b2"
+    }
+  ],
+  "books/zero-to-one": [
+    {
+      "file": "goodreads-hard-thing-zero-to-one.jpg",
+      "caption": "Luo reviewed Zero to One in the same collection as The Hard Thing About Hard Things.",
+      "alt": "Review and four stars for Zero to One",
+      "width": 591,
+      "height": 1280,
+      "sha256": "76068b896f4a68c5831c606c19fe11f81a425dafdcb7b8fcb0783b4c7d7ee2f3"
+    }
   ]
 }
